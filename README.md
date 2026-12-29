@@ -4,26 +4,6 @@ Aplikasi belajar bahasa Jepang untuk penutur bahasa Indonesia. Latihan mencakup 
 
 [Buka situs utama dengan sinkronisasi](https://kotoba-harian.maulana-faiz-4917.chatgpt.site/#studio) · [Kamus dua arah](https://kotoba-harian.maulana-faiz-4917.chatgpt.site/#vocab) · [Catatan audit](docs/audit.txt)
 
-## Cara memasukkan proyek ke GitHub
-
-1. Ekstrak ZIP dan buka folder yang berisi README.md ini.
-2. Masuk ke akun GitHub melalui [GitHub Desktop](https://desktop.github.com/).
-3. Pilih **File → New repository**. Isi nama `kotoba-v7`. Pilih lokasi penyimpanan yang berbeda dari folder ekstraksi. Biarkan opsi membuat README baru tidak dicentang. Klik **Create repository**.
-4. Buka folder repositori baru lewat **Repository → Show in Explorer**. Dari folder hasil ekstraksi, salin seluruh isinya ke folder repositori baru, termasuk berkas dan folder yang namanya diawali titik. Pastikan `README.md`, `package.json`, `app`, `public`, dan `docs` ada di tingkat teratas. Jangan menyalin ZIP.
-5. Kembali ke GitHub Desktop. Periksa daftar perubahan dan isi **Summary** dengan `Tambahkan Kotoba v7`. Klik **Commit to main** atau tombol commit sesuai nama cabang yang ditampilkan.
-6. Klik **Publish repository**. Pastikan nama pemilik dan visibilitas sesuai. Centang **Keep this code private** untuk menyimpan kode secara privat, kemudian klik **Publish repository**.
-7. Buka repositori di GitHub. Pastikan berkas README dan folder aplikasi terlihat. Untuk revisi selanjutnya, simpan perubahan, lakukan commit, lalu pilih **Push origin**.
-
-## Jika ingin menerbitkan salinan di GitHub Pages
-
-Langkah ini opsional. Menyimpan kode di GitHub tidak mengubah situs utama dan tidak menyinkronkan pembaruan antara kedua proyek.
-
-- Buka **Settings → Pages → Build and deployment** di repositori GitHub.
-- Pilih **Deploy from a branch**, pilih cabang `main` atau cabang tujuan, pilih folder `/docs`, lalu **Save**.
-- Setelah penerbitan selesai, buka tautan **Visit site** yang ditampilkan GitHub. Di GitHub Free, gunakan repositori publik untuk Pages. Jika ingin kode sumber tetap privat, simpan repositori utama secara privat dan gunakan repositori publik lain yang hanya memuat isi `docs`, dengan sumber `/(root)`. Semua yang diterbitkan di Pages dapat dilihat pengunjung, termasuk kode dan data belajar versi statis.
-
-Versi Pages menjalankan latihan dan menyimpan progres di browser. Progres di alamat ini terpisah dari akun di situs utama. Untuk belajar dengan progres yang sama di HP dan laptop, gunakan situs utama dengan akun yang sama di kedua perangkat.
-
 ## Menjalankan secara lokal
 
 Buka `docs/index.html` di browser modern atau jalankan perintah berikut dari akar proyek jika Python terpasang.
