@@ -1,0 +1,57 @@
+Kotoba v7 • Audit kosakata
+28 Desember 2026
+
+Cakupan
+
+Audit otomatis memeriksa 11.024 kartu. Semuanya memiliki identitas dan bentuk tulis yang unik serta isian bacaan, romaji, arti dan level. Jumlah ini mencakup variasi ejaan, ungkapan, imbuhan dan bentuk sopan. Pemeriksaan juga mencakup pasangan kalimat dan terjemahan pada 2.114 kartu yang memiliki contoh, serta tautan kosakata untuk 2.152 kanji berlevel. Sebanyak 235 kanji pelengkap untuk nama tidak memiliki contoh kosakata.
+
+Rincian per kartu yang memerlukan tinjauan tersedia di /tinjauan-kata.txt. Catatan ini dapat saling tumpang tindih.
+
+Hasil pembaruan dari v6
+
+Sebanyak 1.821 kartu diubah. Satu kartu bisa memuat beberapa perbaikan.
+
+• 1.322 arti diperbaiki atau diperjelas, termasuk pilihan makna sesuai bacaan.
+• 463 kartu dipindahkan level. Isi dan urutan kata dalam bab lama dipertahankan.
+• 62 label jenis kata diperbaiki.
+• 48 romaji disesuaikan, termasuk penggunaan spasi pada ungkapan.
+• 21 entri menerima penjelasan bacaan alternatif. Sebanyak 16 contoh kalimat diganti beserta terjemahannya dan 3 terjemahan contoh lain diperjelas.
+• 10 ungkapan mendapat penyesuaian pelafalan partikel は pada suara perangkat.
+• Bacaan 助手 dikoreksi dari じょし menjadi じょしゅ (joshu).
+
+Contoh
+
+大家 dibaca おおや (ōya) untuk pemilik rumah sewa dan たいか (taika) untuk ahli terkemuka.
+大勢 dibaca おおぜい (ōzei) untuk banyak orang dan たいせい (taisei) untuk situasi umum.
+羽 dibaca はね (hane) untuk sayap atau bulu dan わ (wa) untuk menghitung burung atau kelinci.
+では dibaca de wa. Bunyi partikel は berbeda dengan bunyi huruf は yang berdiri sendiri.
+
+Metode dan batasan
+
+Pemeriksaan membandingkan bentuk tulis dan bacaan setelah menyamakan jenis kana, lebar karakter serta penanda imbuhan. Ada 10.924 padanan dengan JMdict. Sebanyak 100 kartu tidak memiliki pasangan langsung, terutama frasa, bentuk terkonjugasi dan ejaan alternatif. Seluruh romaji dibandingkan dengan WanaKana setelah menyamakan penulisan vokal panjang, konsonan rangkap, partikel dan gabungan kana serapan. Hasil yang cocok menunjukkan konsistensi alih aksara. Ketepatan makna dan pelafalan sesuai konteks tetap perlu dinilai terpisah.
+
+Pemeriksaan arti memakai perbandingan kosakata Indonesia dengan Langle Jepang–Indonesia serta perbandingan melalui terjemahan Inggris dari JMdict dan Langle Inggris–Indonesia. Sebagian sumber ini juga dipakai pada versi sebelumnya. Dari 11.024 kartu, 9.813 memiliki setidaknya satu kata isi yang sama dengan salah satu rujukan. Sebanyak 1.211 perlu ditelaah lebih lanjut, termasuk frasa dan sinonim. Kecocokan kata tidak menjamin arti benar. Penelaahan kontekstual difokuskan pada kata kerja, ungkapan, kata bermakna ganda dan padanan janggal. Pemeriksaan ini belum mencakup validasi ahli untuk setiap makna, setiap contoh atau setiap kalimat tata bahasa.
+
+Level setelah audit
+
+N5    1.079
+N4    1.216
+N3    1.770
+N2    2.840
+N1    4.119
+
+Penempatan level mempertimbangkan sumber belajar, kedekatan dengan penggunaan sehari-hari dan kaitan dengan bab. Ada 9.633 pasangan tulisan dan bacaan dengan setidaknya satu acuan level. Sebanyak 1.391 lainnya menggunakan perkiraan kurikulum Kotoba. Pada 2.258 kartu, setidaknya satu acuan memberikan level berbeda. Salah satu acuan menyatukan N5 dan N4. Rujukan lain memiliki cakupan terbatas dan tidak menyertakan label kosakata N1. Selisih perlu ditinjau berdasarkan konteks, termasuk kosakata teknologi yang sengaja diajarkan sejak awal.
+
+Penyelenggara JLPT tidak menerbitkan daftar lengkap kosakata, kanji dan tata bahasa ujian. Level di sini membantu menyusun urutan belajar.
+https://samplequestions.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf#page=10
+
+Sumber pembanding dan lisensi
+
+• JMdict, Electronic Dictionary Research and Development Group, melalui @johnmorrisdotca/jisho v2.14.0. CC BY-SA 4.0. https://www.edrdg.org/edrdg/licence.html
+• @langle/ja dan @langle/ja-id v2026.1225.0, serta @langle/en-id v2026.1224.1. CC BY-SA 4.0. https://github.com/stkhat/langle
+• @polyglot-bundles/ja-jlpt-syllabi v0.1.5, egg rolls JLPT 10k v3. MIT. https://github.com/fustilio/polyglot-bundles
+• kotobako-data v26.7.19, memakai JMdict dan open-anki-jlpt-decks. CC BY-SA 4.0. https://www.npmjs.com/package/kotobako-data
+• WanaKana v5.3.1, MIT, untuk pembandingan romaji. https://wanakana.com/
+
+Koreksi data kosakata Kotoba tersedia dengan lisensi CC BY-SA 4.0. Sumber, pembagian level, bacaan, pilihan makna dan terjemahan telah disesuaikan. Lihat /sumber.txt untuk atribusi data sebelumnya.
+https://creativecommons.org/licenses/by-sa/4.0/

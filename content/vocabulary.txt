@@ -1,0 +1,1308 @@
+#tech
+@%を使います。|Saya menggunakan %.
+パソコンケース Tas laptop|パソコンケースに入れました。|Saya memasukkannya ke dalam tas laptop.
+画面/がめん Layar|画面を見てください。|Silakan lihat layar.
+モニター Monitor
+マイク Mikrofon
+ヘッドホン Headphone
+ケーブル Kabel
+コンセント Stopkontak|コンセントはどこですか。|Di mana stopkontaknya?
+プラグ Steker
+延長コード/えんちょうこーど Kabel sambungan
+電源/でんげん Sumber daya listrik|電源を入れます。|Saya menyalakan perangkat.
+スイッチ Sakelar
+ボタン Tombol|このボタンを押してください。|Silakan tekan tombol ini.
+ルーター Router
+モデム Modem
+ゲーム機/げーむき Konsol gim
+ラジオ Radio
+ビデオカメラ Kamera video
+プロジェクター Proyektor
+スキャナー Pemindai
+メモリーカード Kartu memori
+電卓/でんたく Kalkulator
+イヤホンジャック Soket earphone
+デジタル時計/でじたるどけい Jam digital
+目覚まし時計/めざましどけい Jam beker
+懐中電灯/かいちゅうでんとう Senter
+電球/でんきゅう Bola lampu|新しい電球に替えました。|Saya menggantinya dengan bola lampu baru.
+電気/でんき Listrik
+太陽電池/たいようでんち Sel surya
+アンテナ Antena
+音/おと Suara|音が聞こえます。|Saya mendengar suara.
+#online|Internet & aplikasi|laptop
+@%を確認します。|Saya memeriksa %.
+メール Surel
+アドレス Alamat surel
+パスワード Kata sandi
+アカウント Akun
+ユーザー名/ゆーざーめい Nama pengguna
+設定/せってい Pengaturan
+通知/つうち Notifikasi
+画質/がしつ Kualitas gambar
+音量/おんりょう Volume suara
+番号/ばんごう Nomor
+電話番号/でんわばんごう Nomor telepon
+電波/でんぱ Sinyal radio|電波が弱いです。|Sinyalnya lemah.
+接続/せつぞく Koneksi|接続を確認してください。|Tolong periksa koneksinya.
+速度/そくど Kecepatan
+容量/ようりょう Kapasitas
+履歴/りれき Riwayat
+情報/じょうほう Informasi
+記事/きじ Artikel
+投稿/とうこう Unggahan
+コメント Komentar
+メッセージ Pesan
+リンク Tautan
+画像/がぞう Gambar digital
+動画/どうが Video
+音声/おんせい Audio
+@%を開きます。|Saya membuka %.
+ファイル Berkas
+フォルダー Folder
+ブラウザー Peramban
+アプリ Aplikasi
+ページ Halaman
+サイト Situs web
+ブログ Blog
+地図/ちず Peta
+メニュー Menu
+チャット Obrolan daring
+@%が必要です。|Saya membutuhkan %.
+インターネット Internet
+ネットワーク Jaringan
+ソフト Perangkat lunak
+データ Data
+許可/きょか Izin
+登録/とうろく Pendaftaran
+更新/こうしん Pembaruan
+検索/けんさく Pencarian
+翻訳/ほんやく Terjemahan
+保存/ほぞん Penyimpanan
+充電/じゅうでん Pengisian daya
+再起動/さいきどう Mulai ulang perangkat
+#home
+@家に%があります。|Di rumah ada %.
+庭/にわ Kebun
+玄関/げんかん Area masuk rumah|玄関で靴を脱ぎます。|Saya melepas sepatu di pintu masuk rumah.
+階段/かいだん Tangga|階段を上ります。|Saya naik tangga.
+廊下/ろうか Koridor
+台所/だいどころ Dapur
+居間/いま Ruang keluarga
+寝室/しんしつ Kamar tidur
+浴室/よくしつ Kamar mandi
+トイレ Toilet
+洗面所/せんめんじょ Ruang cuci muka
+ベランダ Balkon
+屋根/やね Atap|屋根の上に猫がいます。|Ada kucing di atas atap.
+壁/かべ Dinding|壁に時計があります。|Ada jam di dinding.
+床/ゆか Lantai|床を掃除します。|Saya membersihkan lantai.
+天井/てんじょう Langit-langit|この部屋は天井が高いです。|Langit-langit kamar ini tinggi.
+畳/たたみ Tikar tatami
+押し入れ/おしいれ Lemari dinding
+家具/かぐ Perabot
+ソファー Sofa
+棚/たな Rak
+本棚/ほんだな Rak buku
+引き出し/ひきだし Laci
+たんす Lemari pakaian|たんすに服をしまいます。|Saya menyimpan pakaian di lemari.
+カーテン Tirai|朝、カーテンを開けます。|Pagi hari saya membuka tirai.
+じゅうたん Karpet
+布団/ふとん Kasur futon
+枕/まくら Bantal
+毛布/もうふ Selimut|毛布をもう一枚ください。|Tolong beri saya satu selimut lagi.
+シーツ Seprai
+クッション Bantal sofa
+ランプ Lampu
+扇風機/せんぷうき Kipas angin
+掃除機/そうじき Pengisap debu
+ごみ箱/ごみばこ Tempat sampah
+ほうき Sapu
+バケツ Ember
+雑巾/ぞうきん Kain lap
+洗剤/せんざい Detergen
+石鹸/せっけん Sabun
+歯ブラシ/はぶらし Sikat gigi
+歯磨き粉/はみがきこ Pasta gigi
+タオル Handuk
+シャンプー Sampo
+ドライヤー Pengering rambut
+シャワー Pancuran mandi
+蛇口/じゃぐち Keran
+洗面台/せんめんだい Wastafel
+アイロン Setrika
+ハンガー Gantungan baju
+スリッパ Sandal rumah
+花瓶/かびん Vas bunga
+置物/おきもの Pajangan
+#kitchen|Dapur & peralatan|house
+@台所に%があります。|Di dapur ada %.
+鍋/なべ Panci
+フライパン Wajan
+包丁/ほうちょう Pisau dapur
+まな板/まないた Talenan
+やかん Cerek
+炊飯器/すいはんき Penanak nasi
+電子レンジ/でんしれんじ Microwave
+オーブン Oven
+トースター Pemanggang roti
+ミキサー Blender
+コンロ Kompor
+流し台/ながしだい Bak cuci piring
+冷凍庫/れいとうこ Lemari pembeku
+食器/しょっき Peralatan makan
+食器棚/しょっきだな Lemari piring
+茶碗/ちゃわん Mangkuk nasi
+お椀/おわん Mangkuk sup
+丼/どんぶり Mangkuk besar
+フォーク Garpu
+ナイフ Pisau makan
+おたま Sendok sayur
+しゃもじ Centong nasi
+ざる Saringan
+ボウル Mangkuk adonan
+ふた Tutup wadah
+瓶/びん Botol kaca
+缶/かん Kaleng
+箱/はこ Kotak
+容器/ようき Wadah
+水筒/すいとう Botol minum
+カップ Cangkir
+マグカップ Mug
+急須/きゅうす Teko teh
+湯飲み/ゆのみ Cangkir teh Jepang
+ストロー Sedotan
+エプロン Celemek
+スポンジ Spons
+ラップ Plastik pembungkus
+アルミホイル Aluminium foil
+はかり Timbangan
+弁当箱/べんとうばこ Kotak bekal
+#school
+@学校で%を使います。|Saya memakai % di sekolah.
+ボールペン Pulpen
+万年筆/まんねんひつ Pulpen tinta
+シャープペンシル Pensil mekanis
+色鉛筆/いろえんぴつ Pensil warna
+鉛筆削り/えんぴつけずり Rautan pensil
+マーカー Spidol
+チョーク Kapur tulis
+ホワイトボード Papan tulis putih
+ホッチキス Stapler
+クリップ Klip kertas
+テープ Selotip
+封筒/ふうとう Amplop
+絵の具/えのぐ Cat lukis
+筆/ふで Kuas
+下敷き/したじき Alas tulis
+付箋/ふせん Kertas tempel
+手帳/てちょう Agenda
+メモ Catatan singkat
+画用紙/がようし Kertas gambar
+折り紙/おりがみ Kertas origami
+コンパス Jangka
+分度器/ぶんどき Busur derajat
+手紙/てがみ Surat|友達に手紙を書きます。|Saya menulis surat untuk teman.
+ランドセル Tas sekolah Jepang
+学生証/がくせいしょう Kartu pelajar
+名札/なふだ Tanda nama
+教材/きょうざい Bahan ajar
+参考書/さんこうしょ Buku referensi
+問題集/もんだいしゅう Buku latihan soal
+教室/きょうしつ Ruang kelas|教室で日本語を勉強します。|Saya belajar bahasa Jepang di kelas.
+図書室/としょしつ Perpustakaan sekolah|図書室で本を借ります。|Saya meminjam buku di perpustakaan sekolah.
+体育館/たいいくかん Gedung olahraga|体育館でバスケットボールをします。|Saya bermain basket di gedung olahraga.
+校庭/こうてい Halaman sekolah|校庭でサッカーをします。|Saya bermain sepak bola di halaman sekolah.
+ロッカー Loker
+黒板消し/こくばんけし Penghapus papan tulis
+#study|Belajar & bahasa|book
+@%を勉強しています。|Saya sedang belajar %.
+日本語/にほんご Bahasa Jepang
+インドネシア語/いんどねしあご Bahasa Indonesia
+英語/えいご Bahasa Inggris|学校で英語を習いました。|Saya belajar bahasa Inggris di sekolah.
+中国語/ちゅうごくご Bahasa Mandarin
+韓国語/かんこくご Bahasa Korea
+外国語/がいこくご Bahasa asing
+国語/こくご Bahasa nasional
+数学/すうがく Matematika
+算数/さんすう Aritmetika
+理科/りか Ilmu alam
+科学/かがく Sains
+物理/ぶつり Fisika
+生物学/せいぶつがく Biologi
+歴史/れきし Sejarah
+地理/ちり Geografi
+経済学/けいざいがく Ilmu ekonomi
+文学/ぶんがく Sastra
+美術/びじゅつ Seni rupa
+音楽/おんがく Musik
+文法/ぶんぽう Tata bahasa
+漢字/かんじ Kanji
+ひらがな Hiragana
+カタカナ Katakana
+ローマ字/ろーまじ Romaji
+発音/はつおん Pelafalan
+会話/かいわ Percakapan
+@%を確認しましょう。|Mari kita periksa %.
+単語/たんご Kosakata
+言葉/ことば Kata atau bahasa|この言葉を知っていますか。|Apakah kamu tahu kata ini?
+文字/もじ Huruf
+意味/いみ Arti
+読み方/よみかた Cara baca
+書き方/かきかた Cara menulis
+例文/れいぶん Contoh kalimat
+文章/ぶんしょう Teks
+作文/さくぶん Karangan
+質問/しつもん Pertanyaan
+答え/こたえ Jawaban
+問題/もんだい Soal
+宿題/しゅくだい Pekerjaan rumah
+予定/よてい Rencana
+時間割/じかんわり Jadwal pelajaran
+成績/せいせき Nilai akademik
+点数/てんすう Skor
+経験/けいけん Pengalaman|いい経験でした。|Itu pengalaman yang bagus.
+@明日は%があります。|Besok ada %.
+授業/じゅぎょう Pelajaran
+講義/こうぎ Kuliah
+試験/しけん Ujian
+テスト Tes
+練習/れんしゅう Latihan
+発表/はっぴょう Presentasi
+入学式/にゅうがくしき Upacara masuk sekolah
+卒業式/そつぎょうしき Upacara kelulusan
+遠足/えんそく Karyawisata
+運動会/うんどうかい Festival olahraga
+#food|Makanan|house
+@今日は%を食べました。|Hari ini saya makan %.
+ご飯/ごはん Nasi
+白米/はくまい Nasi putih
+玄米/げんまい Beras pecah kulit
+おにぎり Nasi kepal
+おかゆ Bubur nasi
+寿司/すし Sushi
+刺身/さしみ Sashimi
+天ぷら/てんぷら Tempura
+焼き鳥/やきとり Sate ayam Jepang
+焼き魚/やきざかな Ikan panggang
+焼き肉/やきにく Daging panggang
+すき焼き/すきやき Sukiyaki
+お好み焼き/おこのみやき Okonomiyaki
+たこ焼き/たこやき Takoyaki
+カレー Kari
+チャーハン Nasi goreng
+牛丼/ぎゅうどん Nasi sapi Jepang
+親子丼/おやこどん Nasi ayam dan telur
+弁当/べんとう Bekal makan
+定食/ていしょく Paket makanan
+ラーメン Ramen
+うどん Mi udon
+そば Mi soba
+焼きそば/やきそば Mi goreng Jepang
+パスタ Pasta
+スパゲッティ Spageti
+パン Roti
+食パン/しょくぱん Roti tawar
+サンドイッチ Roti lapis
+ハンバーガー Hamburger
+ピザ Piza
+サラダ Salad
+スープ Sup|スープはまだ熱いです。|Supnya masih panas.
+味噌汁/みそしる Sup miso|朝、味噌汁を飲みます。|Saya makan sup miso pada pagi hari.
+餃子/ぎょうざ Pangsit Jepang|餃子を作ります。|Saya membuat pangsit Jepang.
+唐揚げ/からあげ Ayam goreng karaage
+コロッケ Kroket
+オムレツ Omelet
+卵焼き/たまごやき Telur gulung
+目玉焼き/めだまやき Telur mata sapi
+肉/にく Daging
+牛肉/ぎゅうにく Daging sapi
+鶏肉/とりにく Daging ayam
+豚肉/ぶたにく Daging babi
+羊肉/ようにく Daging domba
+魚/さかな Ikan
+鮭/さけ Salmon
+まぐろ Tuna
+えび Udang
+いか Cumi-cumi
+たこ Gurita
+かに Kepiting
+貝/かい Kerang|海岸で貝を拾いました。|Saya memungut kerang di pantai.
+豆腐/とうふ Tahu
+納豆/なっとう Kedelai fermentasi
+卵/たまご Telur
+チーズ Keju
+ソーセージ Sosis
+ハム Ham
+お菓子/おかし Camilan
+ケーキ Kue
+アイスクリーム Es krim
+クッキー Kukis
+チョコレート Cokelat
+プリン Puding
+団子/だんご Kue beras bulat
+餅/もち Mochi
+せんべい Kerupuk beras
+飴/あめ Permen
+ドーナツ Donat
+#produce|Buah & bahan masak|house
+@市場で%を買いました。|Saya membeli % di pasar.
+果物/くだもの Buah-buahan
+りんご Apel
+みかん Jeruk mandarin
+オレンジ Jeruk
+バナナ Pisang
+いちご Stroberi
+ぶどう Anggur
+すいか Semangka
+メロン Melon
+桃/もも Persik
+梨/なし Pir
+柿/かき Kesemek
+レモン Lemon
+マンゴー Mangga
+パイナップル Nanas
+さくらんぼ Ceri
+梅/うめ Plum Jepang
+アボカド Alpukat
+ココナッツ Kelapa
+野菜/やさい Sayuran
+人参/にんじん Wortel
+大根/だいこん Lobak putih
+玉ねぎ/たまねぎ Bawang bombai
+ねぎ Daun bawang
+にんにく Bawang putih
+生姜/しょうが Jahe
+じゃがいも Kentang
+さつまいも Ubi jalar
+きゅうり Mentimun
+トマト Tomat
+なす Terung
+キャベツ Kol
+レタス Selada
+かぼちゃ Labu
+白菜/はくさい Sawi putih
+ほうれん草/ほうれんそう Bayam
+ピーマン Paprika hijau
+とうもろこし Jagung
+ブロッコリー Brokoli
+もやし Taoge
+きのこ Jamur
+豆/まめ Kacang
+大豆/だいず Kacang kedelai
+枝豆/えだまめ Edamame
+海苔/のり Rumput laut kering
+わかめ Rumput laut wakame
+米/こめ Beras
+小麦粉/こむぎこ Tepung terigu
+砂糖/さとう Gula
+塩/しお Garam
+胡椒/こしょう Merica
+醤油/しょうゆ Kecap asin
+味噌/みそ Pasta miso
+酢/す Cuka
+油/あぶら Minyak
+唐辛子/とうがらし Cabai
+ごま Wijen
+バター Mentega
+蜂蜜/はちみつ Madu
+ジャム Selai
+ソース Saus
+マヨネーズ Mayones
+ケチャップ Saus tomat
+#drinks|Minuman|house
+@%を飲みたいです。|Saya ingin minum %.
+水/みず Air
+お湯/おゆ Air panas
+冷水/れいすい Air dingin
+お茶/おちゃ Teh
+緑茶/りょくちゃ Teh hijau
+紅茶/こうちゃ Teh hitam
+抹茶/まっちゃ Matcha
+麦茶/むぎちゃ Teh jelai
+ウーロン茶/うーろんちゃ Teh oolong
+コーヒー Kopi
+アイスコーヒー Es kopi
+カフェラテ Kopi latte
+ココア Minuman kakao
+ジュース Jus
+オレンジジュース Jus jeruk
+りんごジュース Jus apel
+牛乳/ぎゅうにゅう Susu sapi|朝ご飯の時に牛乳を飲みます。|Saya minum susu sapi saat sarapan.
+豆乳/とうにゅう Susu kedelai
+炭酸水/たんさんすい Air berkarbonasi
+コーラ Minuman kola
+レモネード Limun
+スムージー Smoothie
+スポーツドリンク Minuman olahraga
+#people|Keluarga & orang|chat
+@これは%の写真です。|Ini foto %.
+家族/かぞく Keluarga
+両親/りょうしん Orang tua
+父/ちち Ayah saya
+母/はは Ibu saya
+兄/あに Kakak laki-laki saya
+姉/あね Kakak perempuan saya
+弟/おとうと Adik laki-laki
+妹/いもうと Adik perempuan
+兄弟/きょうだい Saudara kandung
+姉妹/しまい Saudara perempuan
+祖父/そふ Kakek saya
+祖母/そぼ Nenek saya
+祖父母/そふぼ Kakek dan nenek
+孫/まご Cucu
+おじ Paman
+おば Bibi
+いとこ Sepupu
+甥/おい Keponakan laki-laki
+姪/めい Keponakan perempuan
+夫/おっと Suami saya
+妻/つま Istri saya
+息子/むすこ Anak laki-laki
+娘/むすめ Anak perempuan
+夫婦/ふうふ Pasangan suami istri
+親戚/しんせき Kerabat
+赤ちゃん/あかちゃん Bayi
+子供/こども Anak-anak
+大人/おとな Orang dewasa
+若者/わかもの Anak muda
+男の子/おとこのこ Anak lelaki
+女の子/おんなのこ Anak perempuan kecil
+男性/だんせい Pria
+女性/じょせい Wanita
+友達/ともだち Teman
+親友/しんゆう Sahabat
+恋人/こいびと Kekasih
+彼氏/かれし Pacar laki-laki
+彼女/かのじょ Dia perempuan atau pacar|これは彼女の写真です。|Ini fotonya.
+近所の人/きんじょのひと Tetangga
+先輩/せんぱい Senior
+後輩/こうはい Junior
+同級生/どうきゅうせい Teman sekelas
+仲間/なかま Rekan
+お客さん/おきゃくさん Tamu atau pelanggan|お客さんが来ました。|Tamu sudah datang.
+留学生/りゅうがくせい Pelajar asing
+外国人/がいこくじん Orang asing
+日本人/にほんじん Orang Jepang
+インドネシア人/いんどねしあじん Orang Indonesia
+私/わたし Saya|私はインドネシア人です。|Saya orang Indonesia.
+あなた Kamu|これはあなたの本ですか。|Apakah ini bukumu?
+彼/かれ Dia laki-laki
+私たち/わたしたち Kami atau kita|これは私たちの写真です。|Ini foto kami.
+みんな Semua orang
+#jobs|Profesi|book
+@あの人は%です。|Orang itu seorang %.
+先生/せんせい Guru
+学生/がくせい Pelajar atau mahasiswa|私は学生です。|Saya seorang mahasiswa.
+生徒/せいと Murid
+大学生/だいがくせい Mahasiswa
+高校生/こうこうせい Siswa SMA
+中学生/ちゅうがくせい Siswa SMP
+小学生/しょうがくせい Siswa SD
+教授/きょうじゅ Profesor
+研究者/けんきゅうしゃ Peneliti
+医者/いしゃ Dokter
+歯医者/はいしゃ Dokter gigi
+看護師/かんごし Perawat
+薬剤師/やくざいし Apoteker
+獣医/じゅうい Dokter hewan
+会社員/かいしゃいん Karyawan perusahaan
+公務員/こうむいん Pegawai negeri
+社長/しゃちょう Presiden direktur
+部長/ぶちょう Kepala divisi
+店長/てんちょう Kepala toko
+店員/てんいん Pegawai toko
+駅員/えきいん Petugas stasiun
+警察官/けいさつかん Polisi
+消防士/しょうぼうし Pemadam kebakaran
+運転手/うんてんしゅ Sopir
+パイロット Pilot
+船長/せんちょう Kapten kapal
+料理人/りょうりにん Juru masak
+美容師/びようし Penata rambut
+弁護士/べんごし Pengacara
+記者/きしゃ Wartawan
+作家/さっか Penulis
+漫画家/まんがか Komikus
+画家/がか Pelukis
+歌手/かしゅ Penyanyi
+俳優/はいゆう Aktor
+選手/せんしゅ Atlet
+写真家/しゃしんか Fotografer
+音楽家/おんがくか Musisi
+農家/のうか Petani
+漁師/りょうし Nelayan
+大工/だいく Tukang kayu
+建築家/けんちくか Arsitek
+エンジニア Insinyur
+プログラマー Pemrogram
+デザイナー Desainer
+通訳/つうやく Juru bahasa
+翻訳家/ほんやくか Penerjemah tulisan
+受付係/うけつけがかり Resepsionis
+管理人/かんりにん Pengelola gedung
+警備員/けいびいん Petugas keamanan
+#body|Tubuh|good
+@%を指してください。|Tolong tunjuk bagian %.
+体/からだ Tubuh|毎日、体を動かします。|Saya berolahraga setiap hari.
+頭/あたま Kepala
+顔/かお Wajah
+髪/かみ Rambut|髪を切りました。|Saya sudah memotong rambut.
+額/ひたい Dahi
+眉毛/まゆげ Alis
+目/め Mata|目を閉じてください。|Tolong pejamkan mata.
+まぶた Kelopak mata
+まつげ Bulu mata
+耳/みみ Telinga
+鼻/はな Hidung
+頬/ほお Pipi
+口/くち Mulut|口を開けてください。|Tolong buka mulut.
+唇/くちびる Bibir
+歯/は Gigi|毎朝、歯を磨きます。|Saya menyikat gigi setiap pagi.
+舌/した Lidah
+あご Dagu
+首/くび Leher
+喉/のど Tenggorokan
+肩/かた Bahu
+腕/うで Lengan
+肘/ひじ Siku
+手/て Tangan
+手首/てくび Pergelangan tangan
+手のひら/てのひら Telapak tangan
+指/ゆび Jari
+親指/おやゆび Ibu jari
+人差し指/ひとさしゆび Jari telunjuk
+中指/なかゆび Jari tengah
+薬指/くすりゆび Jari manis
+小指/こゆび Kelingking
+爪/つめ Kuku
+胸/むね Dada
+お腹/おなか Perut
+へそ Pusar
+背中/せなか Punggung
+腰/こし Pinggang
+足/あし Kaki
+膝/ひざ Lutut
+足首/あしくび Pergelangan kaki
+かかと Tumit
+力/ちから Kekuatan|力があります。|Saya punya tenaga.
+皮膚/ひふ Kulit
+@%について勉強します。|Saya belajar tentang %.
+骨/ほね Tulang
+筋肉/きんにく Otot
+血/ち Darah
+脳/のう Otak
+心臓/しんぞう Jantung
+肺/はい Paru-paru
+胃/い Lambung
+健康/けんこう Kesehatan
+病気/びょうき Penyakit
+風邪/かぜ Pilek
+熱/ねつ Demam
+咳/せき Batuk
+頭痛/ずつう Sakit kepala
+薬/くすり Obat
+怪我/けが Cedera
+#city|Tempat di kota|house
+@明日、%に行きます。|Besok saya pergi ke %.
+学校/がっこう Sekolah
+大学/だいがく Universitas
+高校/こうこう SMA
+中学校/ちゅうがっこう SMP
+小学校/しょうがっこう SD
+幼稚園/ようちえん Taman kanak-kanak
+図書館/としょかん Perpustakaan
+病院/びょういん Rumah sakit
+薬局/やっきょく Apotek
+銀行/ぎんこう Bank
+郵便局/ゆうびんきょく Kantor pos
+警察署/けいさつしょ Kantor polisi
+交番/こうばん Pos polisi
+消防署/しょうぼうしょ Kantor pemadam kebakaran
+市役所/しやくしょ Balai kota
+会社/かいしゃ Perusahaan
+事務所/じむしょ Kantor
+工場/こうじょう Pabrik
+店/みせ Toko
+本屋/ほんや Toko buku
+花屋/はなや Toko bunga
+パン屋/ぱんや Toko roti
+肉屋/にくや Toko daging
+魚屋/さかなや Toko ikan
+八百屋/やおや Toko sayur
+市場/いちば Pasar
+スーパー Pasar swalayan
+コンビニ Minimarket
+デパート Toserba
+喫茶店/きっさてん Kedai kopi
+カフェ Kafe
+レストラン Restoran
+食堂/しょくどう Kantin
+美容院/びよういん Salon
+映画館/えいがかん Bioskop
+劇場/げきじょう Teater
+博物館/はくぶつかん Museum
+美術館/びじゅつかん Museum seni
+公園/こうえん Taman
+動物園/どうぶつえん Kebun binatang
+水族館/すいぞくかん Akuarium umum
+遊園地/ゆうえんち Taman hiburan
+プール Kolam renang
+ジム Pusat kebugaran
+神社/じんじゃ Kuil Shinto
+お寺/おてら Kuil Buddha
+教会/きょうかい Gereja
+モスク Masjid
+温泉/おんせん Pemandian air panas
+ホテル Hotel
+旅館/りょかん Penginapan Jepang
+寮/りょう Asrama
+アパート Apartemen sederhana
+東京/とうきょう Tokyo|来月、東京に行きます。|Bulan depan saya pergi ke Tokyo.
+家/いえ Rumah|家に帰ります。|Saya pulang ke rumah.
+部屋/へや Kamar
+会議室/かいぎしつ Ruang rapat
+駅/えき Stasiun
+空港/くうこう Bandara
+港/みなと Pelabuhan
+駐車場/ちゅうしゃじょう Tempat parkir
+バス停/ばすてい Halte bus
+#travel|Perjalanan|flag
+@%に乗ります。|Saya naik %.
+車/くるま Mobil
+電車/でんしゃ Kereta listrik
+列車/れっしゃ Kereta api
+地下鉄/ちかてつ Kereta bawah tanah
+新幹線/しんかんせん Shinkansen
+西/にし Barat|西に山があります。|Ada gunung di barat.
+南/みなみ Selatan|南に海があります。|Ada laut di selatan.
+右/みぎ Kanan|右に曲がります。|Saya berbelok ke kanan.
+バス Bus
+タクシー Taksi
+自転車/じてんしゃ Sepeda
+バイク Sepeda motor
+飛行機/ひこうき Pesawat
+船/ふね Kapal
+フェリー Kapal feri
+ボート Perahu
+ヘリコプター Helikopter
+トラック Truk
+エレベーター Lift
+エスカレーター Eskalator
+@%はどこですか。|Di mana %?
+道/みち Jalan
+道路/どうろ Jalan raya
+高速道路/こうそくどうろ Jalan bebas hambatan
+橋/はし Jembatan
+交差点/こうさてん Persimpangan
+信号/しんごう Lampu lalu lintas
+横断歩道/おうだんほどう Zebra cross
+歩道/ほどう Trotoar
+トンネル Terowongan
+入口/いりぐち Pintu masuk
+出口/でぐち Pintu keluar
+改札口/かいさつぐち Gerbang tiket
+ホーム Peron
+乗り場/のりば Tempat naik kendaraan
+券売機/けんばいき Mesin tiket
+窓口/まどぐち Loket
+門/もん Gerbang
+座席/ざせき Tempat duduk
+非常口/ひじょうぐち Pintu darurat
+目的地/もくてきち Tempat tujuan
+@%を確認します。|Saya memeriksa %.
+切符/きっぷ Tiket
+左/ひだり Kiri|左に曲がります。|Saya berbelok ke kiri.
+航空券/こうくうけん Tiket pesawat
+北/きた Utara|北に行きます。|Saya pergi ke utara.
+料金/りょうきん Tarif
+時刻表/じこくひょう Jadwal keberangkatan
+予約/よやく Reservasi|ホテルの予約を確認します。|Saya memeriksa reservasi hotel.
+パスポート Paspor
+ビザ Visa
+荷物/にもつ Barang bawaan
+スーツケース Koper
+出発/しゅっぱつ Keberangkatan
+到着/とうちゃく Kedatangan
+乗り換え/のりかえ Pergantian kendaraan
+住所/じゅうしょ Alamat rumah
+#nature|Alam & cuaca|target
+@写真に%が写っています。|Di foto terlihat %.
+空/そら Langit
+雲/くも Awan
+太陽/たいよう Matahari
+月/つき Bulan di langit
+星/ほし Bintang
+虹/にじ Pelangi
+山/やま Gunung
+富士山/ふじさん Gunung Fuji|富士山が見えます。|Gunung Fuji terlihat.
+丘/おか Bukit
+森/もり Hutan
+林/はやし Hutan kecil
+木/き Pohon
+枝/えだ Ranting
+葉/は Daun
+花/はな Bunga
+桜/さくら Bunga sakura
+草/くさ Rumput
+竹/たけ Bambu
+松/まつ Pohon pinus
+石/いし Batu
+岩/いわ Batu besar
+砂/すな Pasir
+土/つち Tanah
+川/かわ Sungai
+湖/みずうみ Danau
+池/いけ Kolam
+滝/たき Air terjun
+海/うみ Laut
+波/なみ Ombak
+島/しま Pulau
+海岸/かいがん Pantai
+砂浜/すなはま Pantai berpasir
+田んぼ/たんぼ Sawah
+畑/はたけ Ladang
+村/むら Desa
+町/まち Kota kecil
+都市/とし Kota besar
+雪/ゆき Salju|雪が降っています。|Salju sedang turun.
+氷/こおり Es
+霧/きり Kabut
+火/ひ Api
+煙/けむり Asap
+光/ひかり Cahaya
+影/かげ Bayangan
+@%について話しました。|Kami berbicara tentang %.
+天気/てんき Cuaca
+天気予報/てんきよほう Prakiraan cuaca
+気温/きおん Suhu udara
+季節/きせつ Musim
+春/はる Musim semi
+夏/なつ Musim panas
+秋/あき Musim gugur
+冬/ふゆ Musim dingin
+梅雨/つゆ Musim hujan Jepang
+雨/あめ Hujan|雨が降りそうです。|Sepertinya akan turun hujan.
+大雨/おおあめ Hujan deras
+風/かぜ Angin|風が強いです。|Anginnya kencang.
+台風/たいふう Topan
+雷/かみなり Petir
+嵐/あらし Badai
+地震/じしん Gempa bumi
+地球/ちきゅう Bumi
+自然/しぜん Alam
+環境/かんきょう Lingkungan
+空気/くうき Udara
+#animals|Hewan|smile
+@%の絵を描きました。|Saya menggambar %.
+動物/どうぶつ Hewan
+犬/いぬ Anjing
+子犬/こいぬ Anak anjing
+猫/ねこ Kucing
+子猫/こねこ Anak kucing
+うさぎ Kelinci
+ねずみ Tikus
+ハムスター Hamster
+馬/うま Kuda
+牛/うし Sapi
+豚/ぶた Babi
+羊/ひつじ Domba
+やぎ Kambing
+猿/さる Monyet
+象/ぞう Gajah
+虎/とら Harimau
+ライオン Singa
+熊/くま Beruang
+パンダ Panda
+鹿/しか Rusa
+きつね Rubah
+狼/おおかみ Serigala
+りす Tupai
+きりん Jerapah
+しまうま Zebra
+カンガルー Kanguru
+コアラ Koala
+らくだ Unta
+鳥/とり Burung
+鶏/にわとり Ayam
+ひよこ Anak ayam
+あひる Bebek|池にあひるがいます。|Ada bebek di kolam.
+鳩/はと Merpati
+すずめ Burung gereja
+からす Gagak
+ふくろう Burung hantu
+ペンギン Penguin
+鯨/くじら Paus
+イルカ Lumba-lumba
+サメ Hiu
+金魚/きんぎょ Ikan mas koki
+亀/かめ Kura-kura
+蛇/へび Ular
+わに Buaya
+とかげ Kadal
+かえる Katak
+虫/むし Serangga
+蝶/ちょう Kupu-kupu
+蜂/はち Lebah
+蚊/か Nyamuk
+あり Semut
+とんぼ Capung
+くも Laba-laba
+せみ Tonggeret
+かたつむり Siput
+#clothes|Pakaian & aksesori|mark
+@%を買いました。|Saya membeli %.
+服/ふく Pakaian
+洋服/ようふく Pakaian gaya Barat
+着物/きもの Kimono|祭りで着物を着ました。|Saya mengenakan kimono di festival.
+浴衣/ゆかた Yukata
+制服/せいふく Seragam
+上着/うわぎ Jaket luar
+シャツ Kemeja
+ワイシャツ Kemeja formal
+ブラウス Blus
+セーター Sweter
+カーディガン Kardigan
+ジャケット Jaket
+コート Mantel
+パーカー Jaket bertudung
+スーツ Setelan jas
+ワンピース Gaun terusan
+ドレス Gaun pesta
+スカート Rok
+ズボン Celana panjang
+ジーンズ Celana jin
+半ズボン/はんずぼん Celana pendek
+下着/したぎ Pakaian dalam
+水着/みずぎ Baju renang
+パジャマ Piyama
+靴/くつ Sepatu
+靴下/くつした Kaus kaki
+スニーカー Sepatu kets
+サンダル Sandal
+ブーツ Sepatu bot
+帽子/ぼうし Topi
+手袋/てぶくろ Sarung tangan
+マフラー Syal
+ベルト Ikat pinggang
+ネクタイ Dasi
+眼鏡/めがね Kacamata
+サングラス Kacamata hitam
+指輪/ゆびわ Cincin
+ネックレス Kalung
+腕時計/うでどけい Jam tangan
+財布/さいふ Dompet
+リュック Ransel
+ハンドバッグ Tas tangan
+傘/かさ Payung|傘を持って行きます。|Saya membawa payung.
+レインコート Jas hujan
+ハンカチ Sapu tangan
+マスク Masker
+香水/こうすい Parfum
+口紅/くちべに Lipstik
+くし Sisir
+#fun|Hobi & olahraga|smile
+@趣味は%です。|Hobi saya %.
+読書/どくしょ Membaca buku
+旅行/りょこう Bepergian
+散歩/さんぽ Berjalan santai
+料理/りょうり Kegiatan memasak
+釣り/つり Memancing
+登山/とざん Mendaki gunung
+キャンプ Berkemah
+水泳/すいえい Olahraga renang
+サイクリング Bersepeda
+ジョギング Joging
+ダンス Tarian
+カラオケ Karaoke
+園芸/えんげい Berkebun
+手芸/しゅげい Kerajinan tangan
+書道/しょどう Kaligrafi Jepang
+茶道/さどう Upacara minum teh
+ゲーム Bermain gim
+将棋/しょうぎ Bermain shogi
+チェス Bermain catur
+野球/やきゅう Bisbol
+サッカー Sepak bola
+テニス Tenis
+バスケットボール Bola basket
+バレーボール Bola voli
+卓球/たっきゅう Tenis meja
+バドミントン Bulu tangkis
+ゴルフ Golf
+柔道/じゅうどう Judo
+空手/からて Karate
+剣道/けんどう Kendo
+スキー Ski
+ヨガ Yoga
+@%が好きです。|Saya suka %.
+スポーツ Olahraga
+試合/しあい Pertandingan
+映画/えいが Film
+アニメ Animasi Jepang
+漫画/まんが Komik Jepang
+小説/しょうせつ Novel
+雑誌/ざっし Majalah
+新聞/しんぶん Koran
+物語/ものがたり Cerita
+絵/え Gambar
+写真/しゃしん Foto
+歌/うた Lagu
+楽器/がっき Alat musik
+ギター Gitar
+ピアノ Piano
+バイオリン Biola
+ドラム Drum
+コンサート Konser
+祭り/まつり Festival
+花火/はなび Kembang api
+#time|Hari & waktu|target
+@%は休みです。|Saya libur pada hari %.
+月曜日/げつようび Senin
+火曜日/かようび Selasa
+水曜日/すいようび Rabu
+木曜日/もくようび Kamis
+金曜日/きんようび Jumat
+土曜日/どようび Sabtu
+日曜日/にちようび Minggu
+@%、友達に会います。|% saya akan bertemu teman.
+今日/きょう Hari ini
+明日/あした Besok
+明後日/あさって Lusa
+今朝/けさ Pagi ini|今朝、友達に会いました。|Tadi pagi, saya bertemu teman.
+今晩/こんばん Malam ini
+今夜/こんや Nanti malam
+曜日/ようび Hari dalam sepekan|今日は何曜日ですか。|Hari ini hari apa?
+今週/こんしゅう Minggu ini
+来週/らいしゅう Minggu depan
+再来週/さらいしゅう Dua minggu lagi
+週末/しゅうまつ Akhir pekan
+今月/こんげつ Bulan ini
+来月/らいげつ Bulan depan
+今年/ことし Tahun ini
+来年/らいねん Tahun depan
+再来年/さらいねん Dua tahun lagi
+@%、友達に会いました。|% saya bertemu teman.
+昨日/きのう Kemarin
+一昨日/おととい Dua hari lalu
+昨夜/さくや Tadi malam
+先週/せんしゅう Minggu lalu
+先月/せんげつ Bulan lalu
+去年/きょねん Tahun lalu
+一昨年/おととし Dua tahun lalu
+@%に勉強します。|Saya belajar pada %.
+朝/あさ Pagi hari
+昼/ひる Siang hari
+夕方/ゆうがた Sore hari
+夜/よる Malam hari
+夜中/よなか Tengah malam
+早朝/そうちょう Dini hari
+午前中/ごぜんちゅう Pagi menjelang siang
+午後/ごご Setelah tengah hari|午後に勉強します。|Saya belajar setelah tengah hari.
+正午/しょうご Tengah hari
+平日/へいじつ Hari kerja
+休日/きゅうじつ Hari libur
+@%、日本語を勉強します。|% saya belajar bahasa Jepang.
+毎日/まいにち Setiap hari
+毎朝/まいあさ Setiap pagi
+毎晩/まいばん Setiap malam
+毎週/まいしゅう Setiap minggu
+毎月/まいつき Setiap bulan
+一時間/いちじかん Satu jam|一時間、日本語を勉強します。|Saya belajar bahasa Jepang selama satu jam.
+三十分/さんじゅっぷん Tiga puluh menit|三十分、日本語を勉強します。|Saya belajar bahasa Jepang selama tiga puluh menit.
+一日中/いちにちじゅう Sepanjang hari
+@%に日本へ行きます。|Saya pergi ke Jepang pada bulan %.
+一月/いちがつ Januari
+二月/にがつ Februari
+三月/さんがつ Maret
+四月/しがつ April
+五月/ごがつ Mei
+六月/ろくがつ Juni
+七月/しちがつ Juli
+八月/はちがつ Agustus
+九月/くがつ September
+十月/じゅうがつ Oktober
+十一月/じゅういちがつ November
+十二月/じゅうにがつ Desember
+#number|Angka & hitungan|grid
+@「%」と書いてください。|Tolong tulis angka %.
+零/れい Nol
+一/いち Satu
+二/に Dua
+三/さん Tiga
+四/よん Empat
+五/ご Lima
+六/ろく Enam
+七/なな Tujuh
+八/はち Delapan
+九/きゅう Sembilan
+十/じゅう Sepuluh
+十一/じゅういち Sebelas
+十二/じゅうに Dua belas
+二十/にじゅう Dua puluh
+百/ひゃく Seratus
+千/せん Seribu
+一万/いちまん Sepuluh ribu
+円/えん Yen|百円です。|Harganya seratus yen.
+百万/ひゃくまん Satu juta
+一億/いちおく Seratus juta
+@りんごを%ください。|Tolong beri saya % apel.
+一つ/ひとつ Satu buah
+二つ/ふたつ Dua buah
+三つ/みっつ Tiga buah
+四つ/よっつ Empat buah
+五つ/いつつ Lima buah
+六つ/むっつ Enam buah
+七つ/ななつ Tujuh buah
+八つ/やっつ Delapan buah
+九つ/ここのつ Sembilan buah
+@学生が%います。|Ada % mahasiswa.
+一人/ひとり Satu orang
+二人/ふたり Dua orang
+三人/さんにん Tiga orang
+四人/よにん Empat orang
+五人/ごにん Lima orang
+@%を教えてください。|Tolong beri tahu saya %.
+数/かず Jumlah
+値段/ねだん Harga
+金額/きんがく Nominal uang
+年齢/ねんれい Usia
+時間/じかん Waktu
+日付/ひづけ Tanggal
+#verb|Kata kerja|pencil
+@毎日、%ます。|Setiap hari saya %.
+食べる/たべる Makan|朝ご飯を食べます。|Saya sarapan.
+飲む/のむ Minum|水を飲みます。|Saya minum air.
+見る/みる Melihat|海を見ます。|Saya melihat laut.
+聞く/きく Mendengarkan|音楽を聞きます。|Saya mendengarkan musik.
+読む/よむ Membaca|漫画を読みます。|Saya membaca komik.
+書く/かく Menulis|名前を書きます。|Saya menulis nama.
+話す/はなす Berbicara|日本語で話します。|Saya berbicara dalam bahasa Jepang.
+言う/いう Mengatakan|ありがとうと言います。|Saya mengucapkan terima kasih.
+行く/いく Pergi|学校へ行きます。|Saya pergi ke sekolah.
+来る/くる Datang|友達が来ます。|Teman saya datang.
+帰る/かえる Pulang|家に帰ります。|Saya pulang ke rumah.
+歩く/あるく Berjalan|駅まで歩きます。|Saya berjalan ke stasiun.
+走る/はしる Berlari|公園で走ります。|Saya berlari di taman.
+起きる/おきる Bangun tidur|六時に起きます。|Saya bangun pukul enam.
+寝る/ねる Tidur|もう寝ます。|Saya mau tidur sekarang.
+洗う/あらう Mencuci|手を洗います。|Saya mencuci tangan.
+着る/きる Mengenakan pakaian|シャツを着ます。|Saya memakai kemeja.
+脱ぐ/ぬぐ Melepas pakaian|上着を脱ぎます。|Saya melepas jaket.
+入る/はいる Masuk|部屋に入ります。|Saya masuk kamar.
+出る/でる Keluar|家を出ます。|Saya keluar rumah.
+開ける/あける Membuka|窓を開けます。|Saya membuka jendela.
+閉める/しめる Menutup|ドアを閉めます。|Saya menutup pintu.
+買う/かう Membeli|カメラを買います。|Saya membeli kamera.
+売る/うる Menjual|車を売ります。|Saya menjual mobil.
+払う/はらう Membayar|お金を払います。|Saya membayar.
+待つ/まつ Menunggu|ここで待ちます。|Saya menunggu di sini.
+会う/あう Bertemu|先生に会います。|Saya menemui guru.
+働く/はたらく Bekerja|会社で働きます。|Saya bekerja di perusahaan.
+休む/やすむ Beristirahat|少し休みます。|Saya istirahat sebentar.
+遊ぶ/あそぶ Bermain|友達と遊びます。|Saya bermain dengan teman.
+習う/ならう Mempelajari|ピアノを習います。|Saya belajar piano.
+教える/おしえる Mengajar|英語を教えます。|Saya mengajar bahasa Inggris.
+覚える/おぼえる Menghafal|漢字を覚えます。|Saya menghafal kanji.
+忘れる/わすれる Lupa|時々名前を忘れます。|Saya kadang lupa nama.
+分かる/わかる Mengerti|日本語が少し分かります。|Saya sedikit mengerti bahasa Jepang.
+借りる/かりる Meminjam|本を借ります。|Saya meminjam buku.
+貸す/かす Meminjamkan|傘を貸します。|Saya meminjamkan payung.
+返す/かえす Mengembalikan|本を返します。|Saya mengembalikan buku.
+持つ/もつ Membawa atau memegang|荷物を持ちます。|Saya membawa barang.
+置く/おく Meletakkan|机に置きます。|Saya meletakkannya di meja.
+取る/とる Mengambil|ペンを取ります。|Saya mengambil pena.
+使う/つかう Menggunakan|スマホを使います。|Saya menggunakan ponsel pintar.
+作る/つくる Membuat|お弁当を作ります。|Saya membuat bekal.
+切る/きる Memotong|紙を切ります。|Saya memotong kertas.
+送る/おくる Mengirim|メールを送ります。|Saya mengirim surel.
+探す/さがす Mencari|鍵を探します。|Saya mencari kunci.
+乗る/のる Naik kendaraan|電車に乗ります。|Saya naik kereta.
+降りる/おりる Turun dari kendaraan|次の駅で降ります。|Saya turun di stasiun berikutnya.
+立つ/たつ Berdiri|ここに立ちます。|Saya berdiri di sini.
+座る/すわる Duduk|ここに座ります。|Saya duduk di sini.
+#adj|Kata sifat|smile
+@このかばんは%です。|Tas ini %.
+大きい/おおきい Besar
+小さい/ちいさい Kecil
+新しい/あたらしい Baru|新しいスマホが欲しいです。|Saya ingin punya ponsel pintar baru.
+古い/ふるい Lama atau tua|これは古い写真です。|Ini foto lama.
+高い/たかい Mahal atau tinggi|この時計は高いです。|Jam ini mahal.
+安い/やすい Murah
+重い/おもい Berat
+軽い/かるい Ringan
+かわいい Lucu atau imut|この猫はかわいいです。|Kucing ini lucu.
+丈夫/じょうぶ Kuat atau awet|このかばんは丈夫です。|Tas ini awet.
+便利/べんり Praktis
+不便/ふべん Tidak praktis
+赤い/あかい Merah|赤いかばんを買いました。|Saya membeli tas merah.
+青い/あおい Biru|空が青いです。|Langitnya biru.
+白い/しろい Putih
+黒い/くろい Hitam
+黄色い/きいろい Kuning
+@この道は%です。|Jalan ini %.
+長い/ながい Panjang
+短い/みじかい Pendek
+広い/ひろい Luas
+狭い/せまい Sempit
+明るい/あかるい Terang
+暗い/くらい Gelap
+静か/しずか Tenang
+にぎやか Ramai
+危ない/あぶない Berbahaya
+@この料理は%です。|Masakan ini %.
+おいしい Enak
+甘い/あまい Manis
+辛い/からい Pedas
+苦い/にがい Pahit
+酸っぱい/すっぱい Asam
+しょっぱい Asin
+熱い/あつい Panas saat disentuh|このお茶は熱いです。|Teh ini panas.
+冷たい/つめたい Dingin saat disentuh|この水は冷たいです。|Air ini dingin.
+@今日は%です。|Hari ini %.
+暑い/あつい Panas (cuaca)|今日は暑いです。|Hari ini cuacanya panas.
+寒い/さむい Dingin (cuaca)|今日は寒いです。|Hari ini cuacanya dingin.
+涼しい/すずしい Sejuk
+暖かい/あたたかい Hangat
+忙しい/いそがしい Sibuk|今日は忙しいです。|Hari ini saya sibuk.
+楽しい/たのしい Menyenangkan
+@この問題は%です。|Soal ini %.
+難しい/むずかしい Sulit
+易しい/やさしい Mudah
+面白い/おもしろい Menarik
+簡単/かんたん Sederhana
+複雑/ふくざつ Rumit
+#phrase
+@「%」と言いました。|Saya mengucapkan “%”.
+おはようございます Selamat pagi
+こんにちは Selamat siang|先生に「こんにちは」と言いました。|Saya menyapa guru dengan ucapan “konnichiwa”.
+こんばんは Selamat malam
+おやすみなさい Selamat tidur
+さようなら Selamat tinggal
+また明日/またあした Sampai besok
+じゃあね Sampai nanti
+はじめまして Salam kenal
+よろしくお願いします/よろしくおねがいします Mohon kerja samanya
+どういたしまして Sama-sama
+ごめんなさい Maafkan saya
+失礼します/しつれいします Permisi (sopan)|「失礼します」と言いました。|Saya mengucapkan permisi.
+お疲れ様です/おつかれさまです Terima kasih atas kerja kerasnya
+いただきます Ungkapan sebelum makan|食べる前に「いただきます」と言います。|Sebelum makan, kita mengucapkan “itadakimasu”.
+ごちそうさまでした Terima kasih atas hidangannya
+行ってきます/いってきます Saya berangkat
+行ってらっしゃい/いってらっしゃい Hati-hati di jalan
+ただいま Saya pulang
+おかえりなさい Selamat datang kembali
+いらっしゃいませ Selamat datang di toko
+おめでとうございます Selamat
+お元気ですか/おげんきですか Apa kabar?
+元気です/げんきです Saya baik-baik saja
+大丈夫です/だいじょうぶです Tidak apa-apa
+分かりました/わかりました Saya mengerti
+分かりません/わかりません Saya tidak mengerti
+もう一度お願いします/もういちどおねがいします Tolong sekali lagi|すみません、もう一度お願いします。|Maaf, tolong ulangi sekali lagi.
+ちょっと待ってください/ちょっとまってください Tolong tunggu sebentar
+お願いします/おねがいします Tolong (permintaan)|水をお願いします。|Saya minta air, tolong.
+そうです Benar begitu
+いいですね Bagus, ya|そのかばん、いいですね。|Tas itu bagus, ya.
+#verb
+する Melakukan|毎朝、運動をします。|Saya berolahraga setiap pagi.
+ある Ada (benda)|机の上に本があります。|Ada buku di atas meja.
+いる Ada (makhluk hidup)|庭に猫がいます。|Ada kucing di halaman.
+できる Bisa melakukan|料理ができます。|Saya bisa memasak.
+なる Menjadi|先生になりたいです。|Saya ingin menjadi guru.
+選ぶ/えらぶ Memilih satu dari beberapa pilihan|新しいスマホを選びます。|Saya memilih ponsel pintar baru.
+比べる/くらべる Membandingkan dua hal|ノートパソコンと携帯電話を比べます。|Saya membandingkan laptop dan ponsel.
+決める/きめる Memutuskan|明日、旅行の日を決めます。|Besok saya menentukan tanggal perjalanan.
+考える/かんがえる Memikirkan|答えを考えています。|Saya sedang memikirkan jawabannya.
+思う/おもう Berpikir atau berpendapat|この本は面白いと思います。|Menurut saya buku ini menarik.
+知る/しる Mengetahui|彼の名前を知っています。|Saya tahu namanya.
+調べる/しらべる Mencari informasi|辞書で意味を調べます。|Saya mencari artinya di kamus.
+勉強する/べんきょうする Belajar|夜、日本語を勉強します。|Saya belajar bahasa Jepang pada malam hari.
+練習する/れんしゅうする Berlatih|毎日会話を練習します。|Saya berlatih percakapan setiap hari.
+復習する/ふくしゅうする Mengulang pelajaran|授業の後で復習します。|Saya mengulang pelajaran setelah kelas.
+質問する/しつもんする Mengajukan pertanyaan|先生に質問します。|Saya bertanya kepada guru.
+答える/こたえる Menjawab|日本語で答えます。|Saya menjawab dalam bahasa Jepang.
+説明する/せつめいする Menjelaskan|使い方を説明します。|Saya menjelaskan cara pakainya.
+見せる/みせる Memperlihatkan|友達に写真を見せます。|Saya memperlihatkan foto kepada teman.
+伝える/つたえる Menyampaikan|家族に予定を伝えます。|Saya menyampaikan rencana kepada keluarga.
+呼ぶ/よぶ Memanggil|タクシーを呼びます。|Saya memanggil taksi.
+頼む/たのむ Meminta bantuan atau memesan|水を二つ頼みます。|Saya memesan dua gelas air.
+手伝う/てつだう Membantu|母の料理を手伝います。|Saya membantu ibu memasak.
+あげる Memberi|友達に花をあげます。|Saya memberi bunga kepada teman.
+もらう Menerima pemberian|兄に本をもらいました。|Saya mendapat buku dari kakak laki-laki.
+くれる Memberi kepada saya|妹がペンをくれました。|Adik perempuan memberi saya pena.
+渡す/わたす Menyerahkan|受付で鍵を渡します。|Saya menyerahkan kunci di resepsionis.
+受け取る/うけとる Menerima barang|荷物を受け取りました。|Saya sudah menerima paket.
+届ける/とどける Mengantarkan|家まで荷物を届けます。|Saya mengantarkan paket sampai ke rumah.
+届く/とどく Sampai (kiriman)|今日、手紙が届きました。|Suratnya sampai hari ini.
+運ぶ/はこぶ Mengangkut|部屋に椅子を運びます。|Saya mengangkat kursi ke kamar.
+片付ける/かたづける Merapikan|机の上を片付けます。|Saya merapikan permukaan meja.
+掃除する/そうじする Membersihkan|毎朝、部屋を掃除します。|Saya membersihkan kamar setiap pagi.
+洗濯する/せんたくする Mencuci pakaian|日曜日に洗濯します。|Saya mencuci pakaian pada hari Minggu.
+干す/ほす Menjemur|外に服を干します。|Saya menjemur pakaian di luar.
+拭く/ふく Mengelap|タオルで手を拭きます。|Saya mengelap tangan dengan handuk.
+捨てる/すてる Membuang|ごみを捨ててください。|Tolong buang sampahnya.
+拾う/ひろう Memungut|道で鍵を拾いました。|Saya menemukan dan memungut kunci di jalan.
+入れる/いれる Memasukkan|かばんに本を入れます。|Saya memasukkan buku ke tas.
+出す/だす Mengeluarkan|財布からお金を出します。|Saya mengeluarkan uang dari dompet.
+開く/あく Terbuka|ドアが開きました。|Pintunya terbuka.
+閉まる/しまる Tertutup|窓が閉まりました。|Jendelanya tertutup.
+つける Menyalakan|電気をつけます。|Saya menyalakan lampu.
+消す/けす Mematikan atau menghapus|テレビを消します。|Saya mematikan televisi.
+動く/うごく Bergerak|時計が動いています。|Jamnya berjalan.
+止まる/とまる Berhenti|バスが駅で止まります。|Bus berhenti di stasiun.
+止める/とめる Menghentikan|ここに車を止めます。|Saya menghentikan mobil di sini.
+壊れる/こわれる Menjadi rusak|パソコンが壊れました。|Komputernya rusak.
+直す/なおす Memperbaiki|自転車を直します。|Saya memperbaiki sepeda.
+充電する/じゅうでんする Mengisi daya|スマホを充電します。|Saya mengisi daya ponsel.
+押す/おす Menekan atau mendorong|このボタンを押します。|Saya menekan tombol ini.
+引く/ひく Menarik benda|ドアを引いてください。|Tolong tarik pintunya.
+電話する/でんわする Menelepon|父に電話します。|Saya menelepon ayah.
+予約する/よやくする Memesan sebelumnya|ホテルの部屋を予約します。|Saya memesan kamar hotel.
+確認する/かくにんする Memeriksa kembali|予約の時間を確認します。|Saya memeriksa kembali jam reservasi.
+連絡する/れんらくする Menghubungi|後で連絡します。|Saya akan menghubungimu nanti.
+撮る/とる Memotret|写真を撮ってもいいですか。|Bolehkah saya mengambil foto?
+映る/うつる Tampak di layar atau cermin|画面に顔が映っています。|Wajah tampak di layar.
+見える/みえる Terlihat|ここから山が見えます。|Gunung terlihat dari sini.
+聞こえる/きこえる Terdengar|鳥の声が聞こえます。|Suara burung terdengar.
+浴びる/あびる Mandi dengan pancuran|朝、シャワーを浴びます。|Saya mandi dengan pancuran pada pagi hari.
+磨く/みがく Menggosok|寝る前に歯を磨きます。|Saya menggosok gigi sebelum tidur.
+履く/はく Mengenakan sepatu atau celana|新しい靴を履きます。|Saya memakai sepatu baru.
+かぶる Mengenakan penutup kepala|帽子をかぶります。|Saya memakai topi.
+着替える/きがえる Berganti pakaian|部屋で着替えます。|Saya berganti pakaian di kamar.
+掛ける/かける Menggantung atau mengenakan kacamata|眼鏡を掛けます。|Saya memakai kacamata.
+料理する/りょうりする Memasak|週末に料理します。|Saya memasak pada akhir pekan.
+焼く/やく Memanggang|魚を焼きます。|Saya memanggang ikan.
+煮る/にる Merebus dengan bumbu|野菜を煮ます。|Saya merebus sayuran dengan bumbu.
+混ぜる/まぜる Mencampur|卵と牛乳を混ぜます。|Saya mencampur telur dan susu.
+沸かす/わかす Mendidihkan|お湯を沸かします。|Saya mendidihkan air.
+冷やす/ひやす Mendinginkan|冷蔵庫で水を冷やします。|Saya mendinginkan air di kulkas.
+温める/あたためる Menghangatkan|スープを温めます。|Saya menghangatkan sup.
+並ぶ/ならぶ Mengantre|店の前に並びます。|Saya mengantre di depan toko.
+並べる/ならべる Menata berjajar|机に本を並べます。|Saya menata buku berjajar di meja.
+渡る/わたる Menyeberang|橋を渡ります。|Saya menyeberangi jembatan.
+曲がる/まがる Berbelok|次の角を右に曲がります。|Saya belok kanan di tikungan berikutnya.
+通る/とおる Melewati|毎日この道を通ります。|Saya melewati jalan ini setiap hari.
+着く/つく Tiba|九時に駅に着きます。|Saya tiba di stasiun pukul sembilan.
+戻る/もどる Kembali ke tempat semula|教室に戻ります。|Saya kembali ke ruang kelas.
+乗り換える/のりかえる Berganti kendaraan|東京で電車を乗り換えます。|Saya berganti kereta di Tokyo.
+遅れる/おくれる Terlambat|授業に遅れました。|Saya terlambat masuk kelas.
+急ぐ/いそぐ Bergegas|駅まで急ぎます。|Saya bergegas ke stasiun.
+登る/のぼる Mendaki|山に登ります。|Saya mendaki gunung.
+泊まる/とまる Menginap|ホテルに泊まります。|Saya menginap di hotel.
+泳ぐ/およぐ Berenang|海で泳ぎます。|Saya berenang di laut.
+飛ぶ/とぶ Terbang|鳥が空を飛んでいます。|Burung sedang terbang di langit.
+歌う/うたう Bernyanyi|一緒に歌いましょう。|Mari bernyanyi bersama.
+踊る/おどる Menari|友達と踊ります。|Saya menari bersama teman.
+笑う/わらう Tertawa|みんなで笑いました。|Kami semua tertawa.
+泣く/なく Menangis|赤ちゃんが泣いています。|Bayi sedang menangis.
+怒る/おこる Marah|父が怒りました。|Ayah marah.
+喜ぶ/よろこぶ Bergembira|母がとても喜びました。|Ibu sangat senang.
+困る/こまる Mengalami kesulitan|お金がなくて困っています。|Saya kesulitan karena tidak punya uang.
+疲れる/つかれる Merasa lelah|今日はとても疲れました。|Hari ini saya sangat lelah.
+始める/はじめる Memulai|練習を始めます。|Saya memulai latihan.
+始まる/はじまる Dimulai|九時に授業が始まります。|Kelas dimulai pukul sembilan.
+終わる/おわる Selesai|五時に仕事が終わります。|Pekerjaan selesai pukul lima.
+続ける/つづける Melanjutkan|日本語の勉強を続けます。|Saya melanjutkan belajar bahasa Jepang.
+頑張る/がんばる Berusaha sebaik mungkin|明日も頑張ります。|Besok saya akan berusaha sebaik mungkin lagi.

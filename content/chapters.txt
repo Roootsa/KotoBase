@@ -1,0 +1,56 @@
+n4a|Belanja dan izin|Minta izin, coba barang, dan pahami aturan toko.|品|Perhatikan 返品できます (bisa dikembalikan) dan 必要です (diperlukan). Di toko, もいいですか membantumu meminta izin sebelum mencoba sesuatu.
+この店では商品を買った日から七日以内なら、返品できます。レシートが必要です。セールの品は返品できません。|Di toko ini barang boleh dikembalikan dalam waktu tujuh hari sejak dibeli. Struk diperlukan. Barang diskon tidak bisa dikembalikan.
+Barang mana yang bisa dikembalikan?|Barang harga normal, dibeli kemarin, ada struk|Barang diskon yang dibeli hari ini|Barang biasa tanpa struk|Barang biasa yang dibeli bulan lalu|七日以内 berarti dalam tujuh hari. Ada dua syarat lain, yakni membawa struk dan membeli barang dengan harga normal.
+現金 で 払って もいいですか|genkin de haratte mo-ii-desu-ka|Bolehkah saya membayar secara tunai?|現金
+n4b|Naik kereta|Ceritakan pengalaman dan rencanakan perjalanan.|旅|Bedakan 片道 (sekali jalan) dan 往復 (pulang pergi). Untuk jadwal, baca dulu nama kereta, lalu jalur dan waktu kedatangan.
+九時の普通列車は一番線から出ます。九時十分の急行は二番線から出ます。急行は普通列車より早く京都に着きます。|Kereta lokal pukul sembilan berangkat dari jalur satu. Kereta ekspres pukul sembilan lewat sepuluh berangkat dari jalur dua. Kereta ekspres sampai di Kyoto lebih dulu.
+Kalau ingin tiba di Kyoto paling cepat, kereta mana yang dipilih?|九時十分の急行|九時の普通列車|九時の急行|九時十分の普通列車|Perhatikan 早く京都に着きます. Berangkat lebih awal belum tentu tiba lebih cepat.
+急行 に 乗った ことがあります|kyūkō ni notta koto-ga-arimasu|Saya pernah naik kereta ekspres.|急行
+n4c|Kelas dan tempat kerja|Bedakan niat, persiapan, dan tenggat.|課|Kata 締め切り menandai tenggat. Cari tindakan yang harus selesai sebelum waktu itu. Bentuk ておく sering menjelaskan apa yang sebaiknya disiapkan.
+金曜日に発表会があります。木曜日の午後五時までに資料を先生に送ってください。金曜日は朝九時に教室に集まってください。|Acara presentasi diadakan Jumat. Kirim bahan presentasi kepada guru paling lambat Kamis pukul lima sore. Hari Jumat berkumpullah di kelas pukul sembilan pagi.
+Kapan batas terakhir mengirim bahan presentasi?|Kamis pukul 17.00|Kamis pukul 09.00|Jumat pukul 17.00|Jumat pukul 09.00|木曜日 berarti Kamis dan 午後五時 berarti pukul lima sore. までに menunjukkan tenggat.
+会議 の 前に 資料を 読んでおきます|kaigi no mae-ni shiryō-o yonde-okimasu|Saya akan membaca materi terlebih dahulu sebelum rapat. Awali dengan rapat.|会議
+n4d|Kesehatan dan perasaan|Pahami saran, alasan, dan hal yang tidak wajib.|体|Perhatikan perbedaan 休んだほうがいい (sebaiknya beristirahat) dan 来なくてもいい (tidak perlu datang). Yang kedua memberi pilihan.
+田中さん、体調が悪いそうですね。今日の会議には来なくてもいいです。資料は私が後で送りますから、家で休んでください。|Tanaka, saya dengar kondisi badanmu kurang baik. Kamu tidak perlu datang ke rapat hari ini. Saya akan mengirim dokumennya nanti, jadi beristirahatlah di rumah.
+Apa yang diminta dari Tanaka?|Beristirahat di rumah|Mengirim materi hari ini|Memimpin rapat|Datang sesudah rapat|家で休んでください adalah permintaan langsung. Kata 私 merujuk kepada pengirim pesan.
+体調 が 悪い ので 休みます|taichō ga warui node yasumimasu|Saya beristirahat karena kondisi badan saya kurang baik.|体調
+n4e|Tindakan dan bantuan|Nyatakan kemampuan baru, kewajiban, dan bantuan.|助|Dalam 友達に教えてもらった, temanlah yang mengajari. Cari orang sebelum に untuk mengetahui pemberi bantuan.
+先月、この町に引っ越しました。最初はよく道に迷いましたが、隣の人に近道を教えてもらいました。今は一人で駅まで行けるようになりました。|Bulan lalu saya pindah ke kota ini. Awalnya saya sering tersesat, tetapi tetangga memberi tahu jalan pintas. Sekarang saya bisa pergi sendiri ke stasiun.
+Apa yang bisa dilakukan penulis sekarang?|Pergi ke stasiun sendirian|Pindah ke kota lain|Mengajari tetangga bahasa Jepang|Mengantar teman ke rumah|行けるようになりました menunjukkan kemampuan yang baru didapat.
+明日 までに 申し込ま なければなりません|ashita made-ni mōshikoma nakereba-narimasen|Saya harus mendaftar paling lambat besok.|申し込む
+n4f|Sifat dan kesan|Jelaskan penampilan dan hasil di luar dugaan.|重|Bedakan kesan awal 重そう (kelihatannya berat) dan hasil yang dirasakan 重かった (ternyata berat). のに sering menunjukkan perbedaan keduanya.
+ネットで見たかばんは小さくて軽そうでした。ところが、店で持ってみると、思ったより重かったです。結局、別のかばんを買いました。|Tas yang saya lihat di internet tampak kecil dan ringan. Namun, ketika saya coba angkat di toko, ternyata lebih berat dari dugaan. Akhirnya saya membeli tas lain.
+Mengapa penulis membeli tas lain?|Tas pertama lebih berat dari dugaan|Tas pertama terlalu mahal|Toko tutup|Tas pertama sudah terjual|軽そう hanya menyatakan kesan. 重かった adalah hasil setelah mencobanya.
+この 部屋 は 暗すぎて 怖いです|kono heya wa kurasugite kowai-desu|Kamar ini terlalu gelap sehingga terasa menakutkan.|怖い
+n4g|Waktu dan kebiasaan|Urutkan kegiatan dan ungkapkan kemungkinan.|時|Kata てから menetapkan urutan. Perhatikan apakah tindakan selanjutnya pasti dilakukan atau hanya mungkin dilakukan.
+土曜日はいつも洗濯をしてから、買い物に行きます。でも、今週は朝から雨が降るかもしれません。雨なら、買い物は日曜日にします。|Setiap Sabtu saya biasanya mencuci lalu berbelanja. Namun, minggu ini mungkin hujan sejak pagi. Kalau hujan saya akan berbelanja hari Minggu.
+Jika Sabtu hujan, kapan penulis berbelanja?|日曜日|土曜日の朝|金曜日|土曜日の夜|雨なら berarti jika hujan. Rencana cadangan disebut di kalimat terakhir.
+いつも 洗濯して から 買い物に 行きます|itsumo sentaku-shite kara kaimono-ni ikimasu|Saya selalu pergi berbelanja setelah mencuci. Awali dengan “selalu”.|いつも
+n3a|Keputusan di tempat kerja|Kenali siapa yang membuat keputusan dan kapan berlaku.|決|Dalam pengumuman, ことになりました menyampaikan hasil keputusan. Kata 次第 menghubungkan sesuatu yang masih ditunggu dengan langkah berikutnya.
+来月から会議の資料は印刷せず、メールで送ることになりました。送信する日はまだ決まっていません。日程が決まり次第、担当者から皆さんに連絡します。|Mulai bulan depan bahan rapat akan dikirim lewat surel tanpa dicetak. Hari pengiriman belum ditentukan. Penanggung jawab akan menghubungi semua orang segera setelah jadwal ditetapkan.
+Hal apa yang belum ditentukan?|資料を送る日|資料の送り方|連絡する人|新しい方法を始める月|まだ決まっていません secara langsung merujuk pada 送信する日, yaitu hari pengiriman.
+日程 が 決まり 次第 連絡します|nittei ga kimari shidai renraku-shimasu|Saya akan menghubungi Anda segera setelah jadwal ditetapkan.|日程
+n3b|Masyarakat dan berita|Baca sumber berita, peran, dan pokok pembahasan.|社|Pisahkan sumber informasi dari pihak yang melakukan tindakan. Setelah によると biasanya ada isi berita. として menjelaskan peran.
+市の発表によると、来月から外国人のための相談会が開かれるそうです。市は通訳として参加できる人を募集しています。相談する人は予約が必要ですが、参加費はかかりません。|Menurut pengumuman pemerintah kota, bulan depan akan dimulai layanan konsultasi untuk warga asing. Kota mencari orang yang dapat bertugas sebagai penerjemah lisan. Pengguna layanan harus memesan tempat, tetapi tidak dikenakan biaya.
+市はどんな人を募集していますか。|通訳ができる人|相談したい人|予約を取った人|参加費を払う人|募集しています berarti sedang mencari peserta atau tenaga. 通訳として menunjukkan peran yang dibutuhkan.
+ボランティア として 活動に 参加しました|borantia to-shite katsudō-ni sanka-shimashita|Saya mengikuti kegiatan itu sebagai sukarelawan. Awali dengan peran saya.|ボランティア
+n3c|Harga, fungsi, dan pilihan|Bandingkan dua barang dari sudut pandang pengguna.|比|Cari kriteria utama sebelum menyimpulkan pilihan. に比べて menandai pembanding dan にとって menyebut pihak yang memberi penilaian.
+ノートパソコンに比べて、スマホは軽くて持ち運びやすい。しかし、毎日長いレポートを書く私にとっては、画面の大きさと入力のしやすさのほうが重要だ。予算は一台分しかないので、今回はノートパソコンを買うことにした。|Dibandingkan laptop, ponsel lebih ringan dan mudah dibawa. Namun, bagi saya yang menulis laporan panjang setiap hari, ukuran layar dan kemudahan mengetik lebih penting. Karena anggaran hanya cukup untuk satu perangkat, kali ini saya memutuskan membeli laptop.
+筆者がノートパソコンを選んだ理由は何ですか。|長い文章を書きやすいから|スマホより軽いから|二台とも買えるから|値段が一番安いから|Setelah しかし, penulis mengutamakan layar besar dan kemudahan mengetik. Ia perlu menulis laporan panjang.
+私 にとって 価格 より 性能 が 大切です|watashi ni-totte kakaku yori seinō ga taisetsu-desu|Bagi saya, kinerja lebih penting daripada harga. Awali dengan “bagi saya”.|性能
+n3d|Lingkungan dan sebab akibat|Bedakan dampak positif, penyebab masalah, dan persiapan.|災|Cari hasil lebih dahulu. Jika hasilnya menguntungkan, おかげで sering dipakai untuk menghargai penyebabnya. Untuk akibat yang disesalkan, perhatikan せいで.
+先週の台風のせいで、町の一部で停電が続いた。近所の店は、災害に備えて用意していた電池を無料で配った。そのおかげで、住民は夜もラジオで情報を得ることができた。|Karena topan pekan lalu, sebagian kota terus mengalami pemadaman. Toko dekat rumah membagikan baterai yang telah disiapkan untuk bencana secara gratis. Berkat itu, warga bisa mendapat informasi melalui radio pada malam hari.
+「そのおかげで」の「その」は何を指しますか。|店が電池を配ったこと|台風が来たこと|停電が続いたこと|夜になったこと|その mengacu pada bantuan yang baru disebut, yaitu pembagian baterai gratis.
+停電 の せいで 電車が 止まりました|teiden no sei-de densha-ga tomarimashita|Gara-gara listrik padam, kereta berhenti.|停電
+n3e|Perubahan dan tindakan|Pahami kejadian berulang dan kesempatan yang terbatas.|変|たびに menunjukkan pola berulang. うちに menekankan waktu yang tersedia sebelum keadaan berubah.
+新しい仕事を始めたばかりの頃は、会議のたびに分からない言葉が出てきた。最初は家で調べようと思っていたが、帰る頃には忘れてしまった。そこで、忘れないうちにメモすることにした。|Ketika baru mulai bekerja, pada setiap rapat muncul istilah yang tidak saya mengerti. Awalnya saya ingin mencarinya di rumah, tetapi saat pulang saya sudah lupa. Maka saya memutuskan mencatat sebelum lupa.
+筆者はなぜメモするようになりましたか。|帰る前に言葉を忘れるから|上司に言われたから|会議が短くなったから|自宅に辞書がないから|忘れてしまった mengungkapkan bahwa rencana mencari arti di rumah gagal karena penulis telanjur lupa.
+話し合う たびに 理解が 深まります|hanashiau tabi-ni rikai-ga fukamarimasu|Setiap kali berdiskusi, pemahaman semakin dalam.|話し合う
+n3f|Dugaan dan maksud|Ukur keyakinan dan kenali penyangkalan sebagian.|意|Dugaan dari petunjuk dapat memakai ようだ. Perhatikan わけではない ketika seseorang ingin mengoreksi kesimpulan orang lain.
+山田さんは会議でほとんど話さない。だからといって、意見がないわけではない。会議の後で、いつも具体的な提案をメールで送ってくれる。どうやら、話すより書くほうが得意なようだ。|Yamada hampir tidak pernah bicara saat rapat. Itu bukan berarti dia tidak punya pendapat. Setelah rapat ia selalu mengirim usulan konkret lewat surel. Tampaknya dia lebih mahir menulis daripada berbicara.
+山田さんについて筆者はどう考えていますか。|文章のほうが考えを伝えやすいようだ|意見を全く持っていない|会議に参加したくない|提案が具体的ではない|Penulis menduga Yamada lebih mudah mengungkapkan ide lewat tulisan berdasarkan surel yang dikirimnya.
+この 説明は 具体的な わけではありません|kono setsumei-wa gutaiteki-na wake-de-wa-arimasen|Belum bisa dibilang bahwa penjelasan ini konkret.|具体的
+n3g|Alur dan simpulan|Temukan kontras, alasan, dan gagasan utama.|論|Kata sambung memberi petunjuk mengenai arah argumen. Baca kedua sisi sebelum 一方で dan sesudahnya. Cari simpulan setelah つまり.
+オンライン授業なら、遠くに住む学生も参加できる。一方で、自宅では集中しにくいという声もある。そこで、この学校では教室とオンラインの両方を選べるようにした。つまり、学生は自分に合った環境で学べるのだ。|Kelas daring bisa diikuti mahasiswa yang tinggal jauh. Di sisi lain ada yang merasa sulit fokus di rumah. Oleh karena itu, sekolah ini menyediakan pilihan kelas tatap muka maupun daring. Artinya, mahasiswa bisa belajar di lingkungan yang cocok bagi mereka.
+学校が二つの授業形式を用意した目的は何ですか。|学生が自分に合う方法を選べるようにするため|全員を教室に集めるため|授業の時間を短くするため|遠くの学生だけを受け入れるため|つまり mengawali simpulan. Tujuannya memberi setiap mahasiswa pilihan cara belajar yang sesuai.
+難しいです。 それでも 私は 続けます|muzukashii-desu sore-demo watashi-wa tsuzukemasu|Ini sulit. Meski begitu, saya akan melanjutkannya.|それでも

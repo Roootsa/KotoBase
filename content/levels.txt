@@ -1,0 +1,784 @@
+#4a
+@%を払いました。|Saya sudah membayar %.
+家賃/やちん Sewa rumah
+電気代/でんきだい Tagihan listrik
+水道代/すいどうだい Tagihan air
+ガス代/がすだい Tagihan gas
+代金/だいきん Harga yang harus dibayar
+送料/そうりょう Ongkos kirim
+会費/かいひ Iuran anggota
+入場料/にゅうじょうりょう Biaya masuk
+税金/ぜいきん Pajak
+手数料/てすうりょう Biaya layanan|銀行で手数料を払いました。|Saya membayar biaya layanan di bank.
+@%をもらいました。|Saya mendapat %.
+お釣り/おつり Uang kembalian|お釣りを数えました。|Saya menghitung uang kembalian.
+レシート Struk belanja
+領収書/りょうしゅうしょ Kuitansi|領収書をお願いします。|Saya minta kuitansi.
+割引券/わりびきけん Kupon diskon
+給料/きゅうりょう Gaji|今日は給料をもらう日です。|Hari ini saya menerima gaji.
+お小遣い/おこづかい Uang saku
+お土産/おみやげ Oleh-oleh
+お祝い/おいわい Hadiah perayaan|卒業のお祝いをもらいました。|Saya menerima hadiah kelulusan.
+招待状/しょうたいじょう Undangan tertulis
+返事/へんじ Balasan
+@%を持ってきてください。|Tolong bawa %.
+現金/げんきん Uang tunai
+小銭/こぜに Uang receh
+印鑑/いんかん Stempel pribadi
+身分証明書/みぶんしょうめいしょ Kartu identitas
+通帳/つうちょう Buku tabungan
+保険証/ほけんしょう Kartu asuransi
+申込書/もうしこみしょ Formulir pendaftaran
+書類/しょるい Dokumen
+伝票/でんぴょう Slip transaksi
+保証書/ほしょうしょ Kartu garansi
+@%はどこにありますか。|Di mana %?
+売り場/うりば Area penjualan
+試着室/しちゃくしつ Kamar pas
+レジ Kasir (tempat bayar)|レジの前に並びました。|Saya mengantre di depan kasir.
+案内所/あんないじょ Pusat informasi
+品物/しなもの Barang dagangan
+商品/しょうひん Produk
+贈り物/おくりもの Bingkisan
+日用品/にちようひん Keperluan sehari-hari
+食料品/しょくりょうひん Bahan pangan
+自動販売機/じどうはんばいき Mesin penjual otomatis
+@%をお願いします。|Saya minta %.
+会計/かいけい Perhitungan tagihan
+包装/ほうそう Pembungkusan
+配達/はいたつ Pengantaran
+返品/へんぴん Pengembalian barang
+交換/こうかん Penukaran
+修理/しゅうり Perbaikan barang
+注文/ちゅうもん Pesanan
+おかわり Tambahan satu porsi|ご飯のおかわりをお願いします。|Saya minta tambah nasi satu porsi.
+割引/わりびき Potongan harga|学生には割引があります。|Ada potongan harga untuk pelajar.
+見積もり/みつもり Perkiraan biaya
+#4b
+@%で待っています。|Saya menunggu di %.
+改札/かいさつ Gerbang pemeriksaan tiket|改札で切符を見せました。|Saya menunjukkan tiket di gerbang pemeriksaan.
+待合室/まちあいしつ Ruang tunggu
+広場/ひろば Alun-alun
+東口/ひがしぐち Pintu timur
+西口/にしぐち Pintu barat
+南口/みなみぐち Pintu selatan
+北口/きたぐち Pintu utara
+終点/しゅうてん Pemberhentian terakhir|終点まで乗りました。|Saya naik sampai pemberhentian terakhir.
+一番線/いちばんせん Jalur nomor satu
+駅前/えきまえ Depan stasiun
+@%に乗りました。|Saya naik %.
+急行/きゅうこう Kereta ekspres
+特急/とっきゅう Kereta ekspres terbatas
+普通列車/ふつうれっしゃ Kereta lokal|普通列車は各駅に止まります。|Kereta lokal berhenti di setiap stasiun.
+最終電車/さいしゅうでんしゃ Kereta terakhir
+始発/しはつ Kereta pertama
+観光バス/かんこうばす Bus wisata
+夜行バス/やこうばす Bus malam
+汽車/きしゃ Kereta uap
+快速/かいそく Kereta cepat lokal
+レンタカー Mobil sewaan
+@%を確認しました。|Saya mengecek %.
+運賃/うんちん Tarif perjalanan
+片道/かたみち Sekali jalan|片道で五百円です。|Tarif sekali jalan lima ratus yen.
+往復/おうふく Pergi pulang|往復で千円です。|Tarif pergi pulang seribu yen.
+定期券/ていきけん Tiket langganan
+指定席/していせき Kursi dengan reservasi
+自由席/じゆうせき Kursi bebas
+窓側/まどがわ Sisi jendela|窓側に座りたいです。|Saya ingin duduk di sisi jendela.
+通路/つうろ Lorong untuk lewat
+行き先/いきさき Arah tujuan
+道順/みちじゅん Rute perjalanan
+@%に行ったことがあります。|Saya pernah pergi ke %.
+外国/がいこく Negeri asing
+海外/かいがい Luar negeri
+田舎/いなか Pedesaan
+都会/とかい Kawasan perkotaan
+海辺/うみべ Tepi laut
+島国/しまぐに Negara kepulauan
+観光地/かんこうち Tempat wisata
+お城/おしろ Istana Jepang
+庭園/ていえん Taman lanskap
+大使館/たいしかん Kedutaan besar
+@%に気をつけてください。|Berhati-hatilah terhadap %.
+交通事故/こうつうじこ Kecelakaan lalu lintas
+渋滞/じゅうたい Kemacetan|渋滞で遅れました。|Saya terlambat karena macet.
+工事/こうじ Pekerjaan konstruksi|道路の工事が始まりました。|Pekerjaan perbaikan jalan sudah dimulai.
+忘れ物/わすれもの Barang yang tertinggal|電車に忘れ物をしました。|Barang saya tertinggal di kereta.
+落とし物/おとしもの Barang yang tercecer|落とし物を届けました。|Saya menyerahkan barang temuan.
+坂/さか Jalan menanjak
+踏切/ふみきり Perlintasan kereta api
+角/かど Sudut jalan|次の角を左に曲がります。|Belok kiri di sudut jalan berikutnya.
+反対側/はんたいがわ Sisi seberang|郵便局は反対側にあります。|Kantor pos ada di seberang.
+近道/ちかみち Jalan pintas|近道を教えてください。|Tolong tunjukkan jalan pintas.
+#4c
+@%に参加しました。|Saya mengikuti %.
+会議/かいぎ Rapat|会議に少し遅れます。|Saya akan sedikit terlambat datang ke rapat.
+打ち合わせ/うちあわせ Pertemuan koordinasi
+研修/けんしゅう Pelatihan kerja
+説明会/せつめいかい Sesi penjelasan
+見学/けんがく Kunjungan belajar
+講座/こうざ Kursus
+研究会/けんきゅうかい Kelompok kajian
+運動/うんどう Olahraga fisik|毎日運動をしています。|Saya berolahraga setiap hari.
+歓迎会/かんげいかい Pesta penyambutan
+送別会/そうべつかい Pesta perpisahan
+@%を出しました。|Saya menyerahkan %.
+レポート Laporan tertulis|毎週レポートを書きます。|Saya menulis laporan setiap minggu.
+作文用紙/さくぶんようし Kertas karangan
+課題/かだい Tugas yang diberikan
+履歴書/りれきしょ Daftar riwayat hidup
+願書/がんしょ Formulir permohonan
+欠席届/けっせきとどけ Surat izin tidak hadir
+答案/とうあん Lembar jawaban
+資料/しりょう Bahan referensi
+原稿/げんこう Naskah
+計画書/けいかくしょ Dokumen rencana
+@%について話しました。|Kami berbicara tentang %.
+予習/よしゅう Persiapan sebelum pelajaran
+復習/ふくしゅう Pengulangan pelajaran
+授業料/じゅぎょうりょう Uang sekolah
+留学/りゅうがく Studi di luar negeri
+入学/にゅうがく Masuk sekolah
+卒業/そつぎょう Kelulusan sekolah
+進学/しんがく Melanjutkan pendidikan
+就職/しゅうしょく Mendapatkan pekerjaan
+アルバイト Pekerjaan paruh waktu
+残業/ざんぎょう Kerja lembur|今日は残業がありません。|Hari ini tidak ada lembur.
+@%は来週です。|% minggu depan.
+面接/めんせつ Wawancara seleksi
+出張/しゅっちょう Perjalanan dinas
+締め切り/しめきり Tenggat pengumpulan|締め切りは金曜日です。|Batas pengumpulannya hari Jumat.
+入学試験/にゅうがくしけん Ujian masuk sekolah
+発表会/はっぴょうかい Acara presentasi
+文化祭/ぶんかさい Festival budaya sekolah
+休講/きゅうこう Pembatalan kuliah|明日の講義は休講です。|Kuliah besok ditiadakan.
+夏休み/なつやすみ Liburan musim panas
+冬休み/ふゆやすみ Liburan musim dingin
+遠征/えんせい Lawatan tim
+@%に聞いてみます。|Saya akan mencoba bertanya kepada %.
+校長/こうちょう Kepala sekolah|校長があいさつをしました。|Kepala sekolah memberi sambutan.
+同僚/どうりょう Rekan kerja
+課長/かちょう Kepala seksi
+上司/じょうし Atasan
+部下/ぶか Bawahan
+社員/しゃいん Pegawai perusahaan
+新人/しんじん Pegawai baru
+担当者/たんとうしゃ Penanggung jawab
+講師/こうし Pengajar kursus
+助手/じょし Asisten
+#4d
+@%があります。|Saya mengalami %.
+腹痛/ふくつう Sakit perut|腹痛で学校を休みました。|Saya tidak masuk sekolah karena sakit perut.
+吐き気/はきけ Rasa mual
+寒気/さむけ Rasa menggigil
+めまい Pusing berputar
+痛み/いたみ Rasa sakit
+鼻水/はなみず Ingus|鼻水が出ます。|Hidung saya berair.
+くしゃみ Bersin|くしゃみが出ました。|Saya bersin.
+やけど Luka bakar|手にやけどをしました。|Tangan saya terkena luka bakar.
+傷/きず Luka|足に小さな傷があります。|Ada luka kecil di kaki saya.
+心配/しんぱい Kekhawatiran|心配をかけてすみません。|Maaf sudah membuatmu khawatir.
+@%が必要です。|Saya memerlukan %.
+休憩/きゅうけい Jeda istirahat
+睡眠/すいみん Tidur (waktu istirahat)|十分な睡眠が必要です。|Saya perlu tidur yang cukup.
+栄養/えいよう Gizi
+検査/けんさ Pemeriksaan
+手術/しゅじゅつ Operasi medis
+入院/にゅういん Rawat inap
+注射/ちゅうしゃ Suntikan
+治療/ちりょう Perawatan medis
+体温計/たいおんけい Termometer badan
+包帯/ほうたい Perban
+@%について聞きました。|Saya bertanya tentang %.
+退院/たいいん Keluar dari rumah sakit
+受付/うけつけ Meja penerimaan
+歯科/しか Poli gigi
+内科/ないか Poli penyakit dalam
+診察/しんさつ Pemeriksaan oleh dokter
+病室/びょうしつ Kamar pasien
+体調/たいちょう Kondisi tubuh
+体重/たいじゅう Berat badan
+身長/しんちょう Tinggi badan
+血圧/けつあつ Tekanan darah
+@%を大切にしています。|Saya menghargai %.
+気持ち/きもち Perasaan
+思い出/おもいで Kenangan|これは旅行の思い出です。|Ini kenangan dari perjalanan saya.
+約束/やくそく Janji
+習慣/しゅうかん Kebiasaan
+友情/ゆうじょう Persahabatan
+自由/じゆう Kebebasan|この部屋は自由に使えます。|Ruangan ini bisa dipakai dengan bebas.
+命/いのち Nyawa
+夢/ゆめ Impian
+笑顔/えがお Wajah tersenyum
+関係/かんけい Hubungan
+@%を思い出しました。|Saya teringat %.
+故郷/ふるさと Kampung halaman
+子供の頃/こどものころ Masa kecil
+お見舞い/おみまい Kunjungan menjenguk|友達のお見舞いに行きました。|Saya pergi menjenguk teman.
+結婚式/けっこんしき Upacara pernikahan
+お葬式/おそうしき Upacara pemakaman
+再会/さいかい Pertemuan kembali
+別れ/わかれ Perpisahan
+お礼/おれい Ucapan terima kasih
+失敗/しっぱい Kegagalan
+成功/せいこう Keberhasilan
+#4e
+@%ことが大切です。|% itu penting.
+謝る/あやまる Meminta maaf
+挨拶する/あいさつする Memberi salam
+相談する/そうだんする Berkonsultasi
+知らせる/しらせる Memberi tahu
+気をつける/きをつける Berhati-hati|車に気をつけることが大切です。|Penting untuk berhati-hati terhadap mobil.
+守る/まもる Menjaga
+助ける/たすける Menolong
+信じる/しんじる Memercayai
+準備する/じゅんびする Mempersiapkan
+間に合う/まにあう Tiba tepat waktu|バスに間に合うように走りました。|Saya berlari agar tidak ketinggalan bus.
+@%つもりです。|Saya berniat %.
+引っ越す/ひっこす Pindah rumah
+通う/かよう Pergi secara rutin|日本語の学校に通うつもりです。|Saya berniat bersekolah di sekolah bahasa Jepang.
+訪ねる/たずねる Berkunjung|日曜日に友達を訪ねるつもりです。|Saya berniat mengunjungi teman hari Minggu.
+迎える/むかえる Menyambut
+戻す/もどす Mengembalikan ke tempat semula
+取りに行く/とりにいく Pergi mengambil
+寄る/よる Mampir
+参加する/さんかする Berpartisipasi
+申し込む/もうしこむ Mendaftar
+招待する/しょうたいする Mengundang
+@%前に、連絡してください。|Hubungi saya sebelum %.
+出かける/でかける Bepergian keluar
+帰国する/きこくする Pulang ke negara asal
+出発する/しゅっぱつする Berangkat
+結婚する/けっこんする Menikah|来年、結婚する予定です。|Saya berencana menikah tahun depan.
+辞める/やめる Mengundurkan diri
+退院する/たいいんする Keluar dari perawatan inap
+運転する/うんてんする Mengemudi
+集まる/あつまる Berkumpul
+移る/うつる Berpindah
+発表する/はっぴょうする Mempresentasikan
+@%のを忘れました。|Saya lupa %.
+数える/かぞえる Menghitung jumlah|お金を数えるのを忘れました。|Saya lupa menghitung uang.
+包む/つつむ Membungkus
+飾る/かざる Menghias
+運動する/うんどうする Berolahraga
+済む/すむ Selesai atau beres|仕事が済むまで待ちます。|Saya menunggu sampai pekerjaan selesai.
+冷ます/さます Mendinginkan makanan panas
+沸く/わく Mendidih|お湯が沸くまで待ちます。|Saya menunggu sampai air mendidih.
+片付く/かたづく Menjadi rapi|部屋が片付くとうれしいです。|Saya senang saat kamar jadi rapi.
+植える/うえる Menanam
+集める/あつめる Mengumpulkan benda
+@%ことがあります。|Kadang saya %.
+間違える/まちがえる Melakukan kekeliruan
+迷う/まよう Tersesat
+寝坊する/ねぼうする Bangun kesiangan
+落とす/おとす Menjatuhkan
+転ぶ/ころぶ Terjatuh
+驚く/おどろく Terkejut
+心配する/しんぱいする Merasa khawatir
+思い出す/おもいだす Mengingat kembali
+遅刻する/ちこくする Datang terlambat
+けんかする Bertengkar
+#4f
+@この部屋は%です。|Kamar ini %.
+きれい Bersih dan indah
+汚い/きたない Kotor
+うるさい Berisik
+寂しい/さびしい Sepi dan terasa sunyi|一人で住むのは寂しいです。|Tinggal sendiri terasa sepi.
+蒸し暑い/むしあつい Panas dan lembap
+涼しさ/すずしさ Kesejukan|木陰の涼しさが好きです。|Saya suka kesejukan di bawah naungan pohon.
+快適/かいてき Nyaman
+安全/あんぜん Aman
+残念/ざんねん Disayangkan|試合がなくなって残念です。|Sayang sekali pertandingannya dibatalkan.
+珍しい/めずらしい Langka|これは珍しい鳥です。|Ini burung langka.
+@あの人は%です。|Orang itu %.
+親切/しんせつ Baik hati
+優しい/やさしい Lembut hati
+厳しい/きびしい Tegas
+まじめ Bersungguh-sungguh
+丁寧/ていねい Sopan dan teliti
+正直/しょうじき Jujur
+元気/げんき Sehat dan bersemangat
+特別/とくべつ Istimewa|今日は特別な日です。|Hari ini hari yang istimewa.
+若い/わかい Muda
+おとなしい Pendiam
+@今日は%です。|Hari ini saya %.
+眠い/ねむい Mengantuk
+恥ずかしい/はずかしい Malu
+うれしい Gembira
+悲しい/かなしい Sedih
+怖い/こわい Takut
+寂しがる/さびしがる Menunjukkan rasa kesepian|弟は一人だと寂しがる。|Adik laki-laki saya terlihat kesepian kalau sendiri.
+暇/ひま Senggang
+幸せ/しあわせ Bahagia
+不安/ふあん Cemas|初めてなので、少し不安です。|Saya sedikit cemas karena ini pertama kalinya.
+楽しみ/たのしみ Hal yang dinantikan|明日の旅行が楽しみです。|Saya menantikan perjalanan besok.
+@このかばんは%です。|Tas ini %.
+柔らかい/やわらかい Lunak
+硬い/かたい Keras
+厚い/あつい Tebal
+薄い/うすい Tipis
+細い/ほそい Ramping|このペンは細いです。|Pena ini ramping.
+太い/ふとい Tebal dan besar|このロープは太いです。|Tali ini tebal dan besar.
+丸い/まるい Bulat
+四角い/しかくい Berbentuk kotak
+美しい/うつくしい Indah
+変/へん Aneh
+@この問題は%です。|Soal ini %.
+大切/たいせつ Berharga|この写真は大切です。|Foto ini berharga.
+大事/だいじ Penting
+正しい/ただしい Benar|その答えは正しいです。|Jawaban itu benar.
+おかしい Janggal
+つまらない Membosankan
+すばらしい Luar biasa bagus
+ひどい Parah|雨がひどいです。|Hujannya parah.
+すごい Hebat
+必要/ひつよう Diperlukan|予約が必要です。|Reservasi diperlukan.
+無理/むり Di luar kemampuan|今日中に終わるのは無理です。|Saya tak sanggup menyelesaikannya hari ini.
+#4g
+@%行きます。|Saya % pergi.
+すぐ Segera
+後で/あとで Nanti|後で行きます。|Saya pergi nanti.
+これから Mulai sekarang|これから勉強します。|Mulai sekarang saya akan belajar.
+今度/こんど Lain kali|今度行きます。|Saya akan pergi lain kali.
+必ず/かならず Pasti
+たぶん Mungkin
+きっと Pasti (dugaan kuat)
+一緒に/いっしょに Bersama-sama|一緒に行きましょう。|Ayo pergi bersama-sama.
+一人で/ひとりで Sendirian|一人で行きます。|Saya pergi sendirian.
+先に/さきに Lebih dahulu|先に行きます。|Saya pergi lebih dahulu.
+@%公園を散歩します。|Saya % berjalan-jalan di taman.
+よく Sering
+時々/ときどき Kadang-kadang
+いつも Selalu
+たまに Sesekali
+大抵/たいてい Biasanya|日曜日は大抵家にいます。|Hari Minggu saya biasanya di rumah.
+毎年/まいとし Setiap tahun|毎年、家族と旅行します。|Setiap tahun saya bepergian bersama keluarga.
+最近/さいきん Akhir-akhir ini|最近、よく公園を散歩します。|Akhir-akhir ini saya sering berjalan-jalan di taman.
+ゆっくり Pelan-pelan
+のんびり Dengan santai
+できるだけ Sebisa mungkin
+@%食べました。|Saya makan %.
+たくさん Banyak sekali
+少し/すこし Sedikit
+全部/ぜんぶ Semuanya
+少々/しょうしょう Sedikit (sopan)|少々お待ちください。|Mohon tunggu sebentar.
+ほとんど Hampir semuanya|ケーキをほとんど食べました。|Saya makan hampir seluruh kue.
+ちょうど Tepat pas|ちょうど三時です。|Tepat pukul tiga.
+もっと Lebih banyak|もっと練習したいです。|Saya ingin lebih banyak berlatih.
+ずっと Jauh lebih|こちらのほうがずっと安いです。|Yang ini jauh lebih murah.
+もう Sudah|もう食べました。|Saya sudah makan.
+まだ Masih|まだ食べています。|Saya masih makan.
+@%、家に帰りました。|% saya pulang ke rumah.
+それから Setelah itu
+やっと Akhirnya (setelah usaha)
+偶然/ぐうぜん Kebetulan|駅で偶然友達に会いました。|Saya kebetulan bertemu teman di stasiun.
+さっき Tadi
+この間/このあいだ Beberapa waktu lalu
+途中で/とちゅうで Di tengah jalan
+急に/きゅうに Tiba-tiba
+結局/けっきょく Pada akhirnya
+先日/せんじつ Tempo hari
+そのまま Langsung tanpa mengubah keadaan|靴はそのままにしてください。|Biarkan sepatunya seperti itu.
+@%話してください。|Tolong bicara %.
+はっきり Dengan jelas
+大きな声で/おおきなこえで Dengan suara keras
+小さな声で/ちいさなこえで Dengan suara pelan
+静かに/しずかに Dengan tenang
+自由に/じゆうに Dengan bebas
+順番に/じゅんばんに Secara bergiliran
+もう一度/もういちど Sekali lagi
+なるべく Sedapat mungkin|なるべく早く来てください。|Tolong datang sedini mungkin.
+しっかり Dengan sungguh-sungguh|説明をしっかり聞いてください。|Tolong dengarkan penjelasan dengan sungguh-sungguh.
+ちゃんと Dengan benar
+#3a
+@%を確認しました。|Saya memeriksa %.
+条件/じょうけん Persyaratan|契約の条件を読みました。|Saya membaca persyaratan kontrak.
+契約/けいやく Kontrak|契約は来月までです。|Kontrak berlaku sampai bulan depan.
+期限/きげん Batas waktu|期限を一日延ばしました。|Batas waktunya diperpanjang satu hari.
+日程/にってい Jadwal kegiatan
+内容/ないよう Isi
+詳細/しょうさい Rincian
+手続き/てつづき Prosedur
+方法/ほうほう Metode
+変更/へんこう Perubahan rencana
+結果/けっか Hasil
+@%について説明しました。|Saya menjelaskan %.
+目的/もくてき Tujuan kegiatan
+理由/りゆう Alasan
+事情/じじょう Latar keadaan
+状況/じょうきょう Situasi
+方針/ほうしん Arah kebijakan
+制度/せいど Sistem kelembagaan
+計画/けいかく Rencana terperinci
+役割/やくわり Peran
+責任/せきにん Tanggung jawab|私が責任を取ります。|Saya akan bertanggung jawab.
+業務/ぎょうむ Tugas pekerjaan
+@%を求めました。|Saya meminta %.
+協力/きょうりょく Kerja sama
+援助/えんじょ Bantuan
+指示/しじ Instruksi
+意見/いけん Pendapat
+提案/ていあん Usulan
+説明/せつめい Penjelasan
+報告/ほうこく Laporan|作業が終わったら報告をお願いします。|Tolong laporkan setelah pekerjaan selesai.
+結論/けつろん Kesimpulan|みんなで結論を出しました。|Kami mengambil kesimpulan bersama.
+証明/しょうめい Pembuktian
+改善/かいぜん Perbaikan mutu|サービスの改善を求めました。|Kami meminta peningkatan kualitas layanan.
+@%が必要です。|Kita memerlukan %.
+努力/どりょく Usaha keras
+能力/のうりょく Kemampuan
+資格/しかく Kualifikasi
+知識/ちしき Pengetahuan
+技術/ぎじゅつ Teknologi atau keterampilan
+判断/はんだん Pertimbangan keputusan|冷静な判断が必要です。|Kita perlu mengambil keputusan dengan tenang.
+自信/じしん Kepercayaan diri
+勇気/ゆうき Keberanian
+理解/りかい Pemahaman
+準備/じゅんび Persiapan
+@%に関する記事を読みました。|Saya membaca artikel mengenai %.
+転職/てんしょく Pindah pekerjaan
+失業/しつぎょう Kehilangan pekerjaan
+採用/さいよう Penerimaan pegawai
+雇用/こよう Perekrutan tenaga kerja
+職場/しょくば Tempat kerja
+職業/しょくぎょう Profesi
+勤務/きんむ Dinas kerja
+退職/たいしょく Berhenti bekerja
+人間関係/にんげんかんけい Hubungan antarorang
+経営/けいえい Pengelolaan usaha
+#3b
+@%に興味があります。|Saya tertarik pada %.
+社会/しゃかい Masyarakat
+文化/ぶんか Kebudayaan
+伝統/でんとう Tradisi
+芸術/げいじゅつ Seni
+政治/せいじ Politik
+経済/けいざい Perekonomian
+教育/きょういく Pendidikan
+国際交流/こくさいこうりゅう Pertukaran internasional
+産業/さんぎょう Industri
+農業/のうぎょう Pertanian
+@%について調べました。|Saya mencari tahu tentang %.
+法律/ほうりつ Hukum
+政府/せいふ Pemerintah|政府が新しい計画を発表しました。|Pemerintah mengumumkan rencana baru.
+選挙/せんきょ Pemilihan umum|来月、市長の選挙があります。|Bulan depan ada pemilihan wali kota.
+国会/こっかい Parlemen nasional
+地方/ちほう Daerah
+首都/しゅと Ibu kota
+住民/じゅうみん Penduduk setempat
+人口/じんこう Jumlah penduduk
+世代/せだい Generasi
+地域/ちいき Wilayah
+@%が話題になりました。|% menjadi topik pembicaraan.
+国籍/こくせき Kewarganegaraan
+人種/じんしゅ Ras manusia
+宗教/しゅうきょう Agama
+平和/へいわ Perdamaian
+戦争/せんそう Perang
+差別/さべつ Diskriminasi
+平等/びょうどう Kesetaraan
+権利/けんり Hak
+義務/ぎむ Kewajiban
+規則/きそく Peraturan
+@%についてのニュースを見ました。|Saya menonton berita tentang %.
+事件/じけん Peristiwa kriminal|警察が事件を調べています。|Polisi sedang menyelidiki kasus itu.
+事故/じこ Kecelakaan
+犯罪/はんざい Kejahatan
+犯人/はんにん Pelaku kejahatan
+被害/ひがい Kerugian akibat insiden
+被害者/ひがいしゃ Korban
+裁判/さいばん Persidangan
+警察/けいさつ Kepolisian
+消防/しょうぼう Pemadaman kebakaran
+救助/きゅうじょ Penyelamatan
+@%について話し合いました。|Kami berdiskusi tentang %.
+国民/こくみん Rakyat suatu negara
+市民/しみん Warga kota
+団体/だんたい Perkumpulan
+組織/そしき Organisasi
+活動/かつどう Aktivitas
+ボランティア Sukarelawan
+寄付/きふ Sumbangan|図書館に本の寄付をしました。|Saya menyumbangkan buku ke perpustakaan.
+支援/しえん Dukungan
+福祉/ふくし Kesejahteraan sosial
+医療/いりょう Layanan kesehatan
+#3c
+@%を比べてみました。|Saya mencoba membandingkan %.
+価格/かかく Harga jual
+費用/ひよう Biaya
+品質/ひんしつ Kualitas produk
+性能/せいのう Kinerja perangkat|二台のパソコンの性能を比べました。|Saya membandingkan kinerja dua komputer.
+機能/きのう Fungsi
+種類/しゅるい Jenis
+特徴/とくちょう Ciri khas
+大きさ/おおきさ Ukuran
+重さ/おもさ Bobot
+長さ/ながさ Panjang sebagai ukuran
+@%を調べる必要があります。|Kita perlu memeriksa %.
+原因/げんいん Penyebab
+影響/えいきょう Pengaruh|台風の影響で電車が止まりました。|Kereta berhenti akibat dampak topan.
+効果/こうか Efek
+価値/かち Nilai guna
+可能性/かのうせい Kemungkinan
+危険性/きけんせい Potensi bahaya
+違い/ちがい Perbedaan
+共通点/きょうつうてん Persamaan
+欠点/けってん Kekurangan
+利点/りてん Keunggulan|この方法の利点は何ですか。|Apa keunggulan metode ini?
+@%を計算しました。|Saya menghitung %.
+平均/へいきん Rata-rata
+合計/ごうけい Jumlah total
+割合/わりあい Proporsi
+差/さ Selisih
+面積/めんせき Luas permukaan
+距離/きょり Jarak|駅から学校までの距離を測りました。|Saya mengukur jarak dari stasiun ke sekolah.
+利益/りえき Keuntungan
+損失/そんしつ Kerugian finansial
+予算/よさん Anggaran|予算は五万円です。|Anggarannya lima puluh ribu yen.
+収入/しゅうにゅう Pendapatan
+@%が増えました。|% bertambah.
+支出/ししゅつ Pengeluaran
+貯金/ちょきん Tabungan
+借金/しゃっきん Utang
+売り上げ/うりあげ Omzet
+消費/しょうひ Konsumsi
+需要/じゅよう Permintaan pasar
+供給/きょうきゅう Pasokan
+生産/せいさん Produksi
+輸出/ゆしゅつ Ekspor
+輸入/ゆにゅう Impor
+@%について考えました。|Saya memikirkan %.
+選択/せんたく Pilihan
+比較/ひかく Perbandingan
+基準/きじゅん Tolok ukur
+対象/たいしょう Sasaran
+範囲/はんい Cakupan
+程度/ていど Tingkat
+限界/げんかい Batas kemampuan
+満足/まんぞく Kepuasan
+不足/ふそく Kekurangan jumlah
+無駄/むだ Pemborosan
+#3d
+@%についての記事を読みました。|Saya membaca artikel tentang %.
+気候/きこう Iklim
+気圧/きあつ Tekanan udara
+湿度/しつど Kelembapan
+温度/おんど Suhu
+大気/たいき Atmosfer
+海洋/かいよう Samudra
+森林/しんりん Kawasan hutan
+砂漠/さばく Gurun
+火山/かざん Gunung berapi
+宇宙/うちゅう Antariksa
+@%に備えています。|Kami mempersiapkan diri menghadapi %.
+災害/さいがい Bencana
+洪水/こうずい Banjir
+津波/つなみ Tsunami
+大雪/おおゆき Salju lebat
+強風/きょうふう Angin kencang
+停電/ていでん Pemadaman listrik|停電で部屋が暗くなりました。|Kamar menjadi gelap karena listrik padam.
+火事/かじ Kebakaran
+非常事態/ひじょうじたい Keadaan darurat
+断水/だんすい Terputusnya pasokan air
+余震/よしん Gempa susulan
+@%を調査しています。|Kami sedang meneliti %.
+資源/しげん Sumber daya
+石油/せきゆ Minyak bumi
+石炭/せきたん Batu bara
+天然ガス/てんねんがす Gas alam
+電力/でんりょく Daya listrik
+水質/すいしつ Kualitas air
+土壌/どじょう Tanah sebagai media tumbuh
+生物/せいぶつ Makhluk hidup
+植物/しょくぶつ Tumbuhan
+野生動物/やせいどうぶつ Hewan liar
+@%について学びました。|Saya belajar tentang %.
+汚染/おせん Pencemaran|川の汚染が問題になっています。|Pencemaran sungai menjadi masalah.
+公害/こうがい Polusi yang merugikan masyarakat
+温暖化/おんだんか Pemanasan iklim
+保護/ほご Perlindungan
+節約/せつやく Penghematan|電気の節約を心がけています。|Saya membiasakan diri menghemat listrik.
+再利用/さいりよう Pemakaian kembali
+リサイクル Daur ulang
+対策/たいさく Langkah penanggulangan
+防災/ぼうさい Mitigasi bencana
+避難/ひなん Evakuasi
+@%が変わりました。|% berubah.
+景色/けしき Pemandangan
+風景/ふうけい Panorama|窓から美しい風景が見えます。|Panorama indah terlihat dari jendela.
+周囲/しゅうい Keadaan sekitar
+様子/ようす Keadaan yang terlihat
+方向/ほうこう Arah
+位置/いち Posisi
+気分/きぶん Suasana hati|散歩すると気分がよくなります。|Suasana hati saya membaik setelah berjalan-jalan.
+雰囲気/ふんいき Suasana tempat
+予報/よほう Prakiraan
+季節の変わり目/きせつのかわりめ Pergantian musim|季節の変わり目は風邪をひきやすいです。|Saat pergantian musim orang mudah terserang flu.
+#3e
+@計画を%必要があります。|Kita perlu % rencana.
+立てる/たてる Menyusun
+見直す/みなおす Meninjau ulang
+進める/すすめる Memajukan
+変える/かえる Mengubah
+実行する/じっこうする Melaksanakan
+延期する/えんきする Menunda
+中止する/ちゅうしする Menghentikan kegiatan|大雨なら試合を中止する予定です。|Jika hujan lebat, pertandingan akan dibatalkan.
+修正する/しゅうせいする Merevisi
+完成させる/かんせいさせる Menuntaskan
+提案する/ていあんする Mengusulkan|別の方法を提案するつもりです。|Saya berniat mengusulkan cara lain.
+@資料を%ように言われました。|Saya diminta % dokumen.
+まとめる Merangkum
+分ける/わける Membagi
+配る/くばる Membagikan
+残す/のこす Menyisakan
+整理する/せいりする Menata
+提出する/ていしゅつする Menyerahkan dokumen|明日までに資料を提出する必要があります。|Saya perlu menyerahkan dokumen paling lambat besok.
+印刷する/いんさつする Mencetak
+追加する/ついかする Menambahkan
+保管する/ほかんする Menyimpan dengan aman
+作成する/さくせいする Membuat dokumen
+@相手の意見を%のは難しいです。|Sulit untuk % pendapat lawan bicara.
+認める/みとめる Mengakui
+受け入れる/うけいれる Menerima dengan terbuka
+理解する/りかいする Memahami
+尊重する/そんちょうする Menghormati
+否定する/ひていする Menyangkal
+予想する/よそうする Memperkirakan
+批判する/ひはんする Mengkritik
+聞き取る/ききとる Menangkap ucapan|早口の日本語を聞き取るのは難しいです。|Sulit menangkap bahasa Jepang yang diucapkan dengan cepat.
+取り入れる/とりいれる Mengadopsi
+疑う/うたがう Meragukan
+@%ことも大事です。|% juga penting.
+断る/ことわる Menolak
+許す/ゆるす Memaafkan
+認め合う/みとめあう Saling mengakui
+譲る/ゆずる Mengalah atau memberi jalan
+話し合う/はなしあう Berdiskusi
+伝わる/つたわる Tersampaikan|気持ちが伝わるとうれしいです。|Saya senang bila perasaan saya tersampaikan.
+付き合う/つきあう Bergaul
+支える/ささえる Menopang
+励ます/はげます Menyemangati
+助け合う/たすけあう Saling menolong
+@%かもしれません。|Mungkin akan %.
+増える/ふえる Bertambah|来年は学生が増えるかもしれません。|Tahun depan jumlah mahasiswa mungkin bertambah.
+減る/へる Berkurang
+変わる/かわる Berubah|会議の日程が変わるかもしれません。|Jadwal rapat mungkin berubah.
+広がる/ひろがる Meluas
+深まる/ふかまる Menjadi makin dalam
+伸びる/のびる Memanjang
+上がる/あがる Naik
+下がる/さがる Turun
+進む/すすむ Maju
+続く/つづく Berlanjut|明日も雨が続くかもしれません。|Besok hujan mungkin masih berlanjut.
+#3f
+@%な方法を探しています。|Saya mencari cara yang %.
+効果的/こうかてき Efektif
+具体的/ぐたいてき Konkret
+現実的/げんじつてき Realistis
+適切/てきせつ Tepat sesuai keadaan
+確実/かくじつ Pasti berhasil
+可能/かのう Memungkinkan
+合理的/ごうりてき Rasional
+新た/あらた Baru (tahap berikutnya)
+独特/どくとく Khas dan unik
+公平/こうへい Adil
+@この説明は%です。|Penjelasan ini %.
+明確/めいかく Jelas dan tegas
+正確/せいかく Akurat
+曖昧/あいまい Samar
+不十分/ふじゅうぶん Kurang memadai
+十分/じゅうぶん Memadai
+単純/たんじゅん Sederhana dan tidak rumit
+詳しい/くわしい Terperinci
+不自然/ふしぜん Tidak alami
+抽象的/ちゅうしょうてき Abstrak
+不思議/ふしぎ Mengherankan
+@彼は%な人です。|Dia orang yang %.
+積極的/せっきょくてき Proaktif
+消極的/しょうきょくてき Pasif
+冷静/れいせい Tenang dalam bersikap
+慎重/しんちょう Berhati-hati dalam bertindak
+熱心/ねっしん Tekun
+素直/すなお Terbuka pada nasihat
+真剣/しんけん Serius
+率直/そっちょく Terus terang
+穏やか/おだやか Kalem
+乱暴/らんぼう Kasar
+@%と感じました。|Saya merasa %.
+悔しい/くやしい Kesal karena gagal
+懐かしい/なつかしい Rindu masa lalu
+うらやましい Iri
+恐ろしい/おそろしい Ngeri
+苦しい/くるしい Tersiksa
+つらい Berat secara emosional
+頼もしい/たのもしい Dapat diandalkan|彼は頼もしいと感じました。|Saya merasa dia dapat diandalkan.
+ありがたい Bersyukur
+面倒/めんどう Merepotkan|手続きが面倒だと感じました。|Saya merasa prosedurnya merepotkan.
+情けない/なさけない Kecewa pada diri sendiri
+@この仕事は%です。|Pekerjaan ini %.
+厄介/やっかい Sulit ditangani
+微妙/びみょう Samar atau sangat tipis|この二つの色には微妙な違いがあります。|Kedua warna ini memiliki perbedaan tipis.
+貴重/きちょう Sangat berharga|これは貴重な経験です。|Ini pengalaman yang sangat berharga.
+重要/じゅうよう Penting sekali
+困難/こんなん Sukar
+退屈/たいくつ Membuat bosan|長い話は退屈です。|Cerita panjang membosankan.
+危険/きけん Penuh bahaya
+不可能/ふかのう Mustahil|今日中に終えるのは不可能です。|Mustahil menyelesaikannya hari ini.
+楽/らく Tidak melelahkan
+得意/とくい Mahir|私は料理が得意です。|Saya mahir memasak.
+#3g
+@%、予定を変更しました。|%, kami mengubah jadwal.
+そのため Oleh karena itu|電車が止まりました。そのため、遅れました。|Kereta berhenti. Karena itu saya terlambat.
+そこで Maka dari itu|道に迷いました。そこで、駅員に聞きました。|Saya tersesat. Maka saya bertanya kepada petugas stasiun.
+しかし Namun
+ところが Namun di luar dugaan|晴れると思いました。ところが、雨が降りました。|Saya kira cuaca akan cerah. Namun, ternyata hujan.
+それでも Meski demikian|疲れました。それでも歩き続けました。|Saya lelah. Meski begitu saya terus berjalan.
+それにしても Walaupun begitu|それにしても、今日は暑いですね。|Meski begitu, hari ini panas sekali, ya.
+一方で/いっぽうで Di sisi lain|都会は便利な一方で、家賃が高いです。|Kota besar praktis, tetapi sewanya mahal.
+その結果/そのけっか Sebagai hasilnya
+ただし Dengan catatan|入場は無料です。ただし、予約が必要です。|Masuk gratis dengan catatan harus memesan dahulu.
+実は/じつは Sebenarnya
+@%増えています。|Jumlahnya % meningkat.
+一気に/いっきに Sekaligus
+徐々に/じょじょに Berangsur-angsur
+次第に/しだいに Lambat laun
+ますます Semakin|日本語がますます好きになりました。|Saya semakin suka bahasa Jepang.
+だんだん Sedikit demi sedikit
+かなり Cukup banyak
+大幅に/おおはばに Secara signifikan
+わずかに Hanya sedikit|気温がわずかに上がりました。|Suhu udara naik sedikit.
+確実に/かくじつに Dengan pasti
+急速に/きゅうそくに Dengan cepat
+@%確認してください。|Tolong periksa %.
+念のため/ねんのため Untuk berjaga-jaga|念のため、時間を確認しましょう。|Untuk berjaga-jaga, mari kita cek waktunya.
+あらかじめ Terlebih dahulu
+直接/ちょくせつ Secara langsung
+改めて/あらためて Sekali lagi secara khusus
+もう少し/もうすこし Sedikit lagi
+十分に/じゅうぶんに Secara memadai
+必ずしも/かならずしも Belum tentu|高い物が必ずしも良いとは限りません。|Barang mahal belum tentu bagus.
+できれば Kalau bisa
+特に/とくに Terutama|特に時間を確認してください。|Tolong periksa terutama waktunya.
+それぞれ Masing-masing
+@%、彼は来ないでしょう。|%, dia tidak akan datang.
+おそらく Kemungkinan besar
+もしかすると Bisa jadi|もしかすると彼は来ないかもしれません。|Bisa jadi dia tidak datang.
+残念ながら/ざんねんながら Sayangnya
+むしろ Justru|今はむしろ休んだほうがいいです。|Sekarang justru lebih baik istirahat.
+実際に/じっさいに Secara nyata|実際に使ってみました。|Saya mencoba menggunakannya sendiri.
+つまり Dengan kata lain|明日は休みです。つまり、学校はありません。|Besok libur. Artinya, tidak ada sekolah.
+どうやら Tampaknya|どうやら道に迷ったようです。|Tampaknya kami tersesat.
+当然/とうぜん Sudah sewajarnya|約束を守るのは当然です。|Menepati janji itu sudah sewajarnya.
+少なくとも/すくなくとも Setidaknya|少なくとも三人は必要です。|Setidaknya perlu tiga orang.
+万一/まんいち Jika sampai terjadi|万一遅れたら、電話してください。|Kalau sampai terlambat, tolong telepon.
+@%、会議が始まりました。|%, rapat dimulai.
+ようやく Akhirnya setelah lama menunggu
+まもなく Tak lama kemudian
+予定通り/よていどおり Sesuai jadwal
+突然/とつぜん Secara mendadak
+その後/そのご Sesudah itu
+翌日/よくじつ Keesokan hari
+同時に/どうじに Pada saat bersamaan|二人は同時に話し始めました。|Mereka berdua mulai berbicara bersamaan.
+先ほど/さきほど Baru saja (sopan)
+再び/ふたたび Kembali lagi
+いよいよ Akhirnya tiba saatnya|いよいよ明日は試験です。|Akhirnya, besok ujian juga.

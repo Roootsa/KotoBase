@@ -1,0 +1,7 @@
+{
+ "name":"Kotoba · Belajar Bahasa Jepang","short_name":"Kotoba","id":"/","lang":"id",
+ "description":"Kamus Jepang dan Indonesia, latihan harian, dan persiapan JLPT.",
+ "start_url":"/","scope":"/","display":"standalone","theme_color":"#305fc6","background_color":"#f6f8fc",
+ "icons":[{"src":"/assets/icon192.png","type":"image/png","sizes":"192x192"},{"src":"/assets/icon512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}],
+ "shortcuts":[{"name":"Kamus","url":"/#vocab"},{"name":"Jadwal adaptif","url":"/#harian"}]
+}

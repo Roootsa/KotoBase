@@ -1,0 +1,318 @@
+KOTOBA • Catatan materi dan sumber
+
+Kotoba mengelompokkan materi N5 sampai N1 sebagai panduan belajar mandiri.
+Pembagian level dan skor latihan adalah perkiraan. Penyelenggara JLPT tidak
+menerbitkan daftar tertutup kosakata, kanji, dan pola tata bahasa yang diujikan.
+https://www.jlpt.jp/e/about/levelsummary.html
+https://samplequestions.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf
+
+Setiap kosakata dihitung berdasarkan bentuk tulis yang berbeda. Koleksi juga
+mencakup ungkapan, imbuhan, bentuk sopan, variasi ejaan dan kosakata pelengkap.
+Satu kata dapat memiliki beberapa arti atau bacaan. Kartu memakai arti pilihan.
+Contoh kalimat tersedia untuk sebagian kata. Materi tata bahasa memakai contoh
+kalimat tersendiri. Romanisasi contoh baru dibantu Kuromoji dan WanaKana.
+Pembacaan otomatis dan padanan kamus bisa keliru tergantung konteks.
+
+Data kosakata tambahan dan kanji hasil adaptasi Kotoba, termasuk pemilihan
+entri, pembagian level, perubahan bacaan, singkatan dan koreksi arti, dibagikan
+dengan lisensi Creative Commons Atribusi-BerbagiSerupa 4.0 Internasional.
+https://creativecommons.org/licenses/by-sa/4.0/
+Berkas pada situs ini tersedia di /dictionary.js dan /extended-kanji.js.
+Koleksi kode situs dan bahan ajar mandiri lainnya terpisah dari data adaptasi.
+
+Sumber kosakata
+• Daftar bentuk dan pengelompokan awal dari @polyglot-bundles/ja-jlpt-syllabi
+  v0.1.5 (egg rolls JLPT 10k v3), MIT. Level N5 dan N4 dipisahkan oleh Kotoba.
+  https://github.com/fustilio/polyglot-bundles/tree/main/packages/ja/syllabi/jlpt
+• Langle @langle/ja-id v2026.1225.0. Sebagian arti ditulis dengan bantuan AI.
+  https://github.com/stkhat/langle
+  Atribusi lengkap dari paket disertakan di bawah.
+
+Sumber kanji
+• Data bacaan, tingkat sekolah dan pemetaan awal dari kanji-data v1.1.0 oleh
+  Septian Ganendra S. K. https://jepang.org/kanji/ dan https://kanjiapi.dev
+  https://github.com/sepTN/kanji-data, termasuk pengelompokan Jonathan Waller.
+• KANJIDIC dan JMdict adalah milik Electronic Dictionary Research and Development
+  Group, digunakan sesuai https://www.edrdg.org/edrdg/licence.html
+• Tabel mencakup varian tulisan dan aksara nama sebagai materi pelengkap. Angka
+  per level menghitung tiap aksara satu kali, termasuk yang diajarkan di bab lama.
+
+# @langle/ja-id
+
+Japanese–Indonesian dictionary for the Langle browser extension: Indonesian meanings of Japanese words and phrases.
+
+The files are JSON data that the extension downloads, checks against the SHA-256 values it ships with and reads. They contain no code.
+
+## Sources
+
+- [Indonesian Wiktionary (Wikikamus), Japanese entries](https://id.wiktionary.org/), extracted by wiktextract and published by kaikki.org: Indonesian definitions of Japanese words. By the contributors to Wikikamus, listed in each page's history. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [English Wiktionary, translation tables](https://kaikki.org/dictionary/English/), extracted by wiktextract and published by kaikki.org: Indonesian translations beside the Japanese ones in a sense's translation table. By the contributors to Wiktionary, listed in each page's history. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Indonesian Wiktionary (Wikikamus), Indonesian entries' translation tables](https://id.wiktionary.org/), extracted by wiktextract and published by kaikki.org: Indonesian words whose translation tables list the Japanese word. By the contributors to Wikikamus, listed in each page's history. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Wordnet Bahasa (Indonesian)](https://github.com/omwn/omw-data), as packaged in the Open Multilingual Wordnet 1.4 (https://omwn.org/): Indonesian words of the Japanese words' synsets. By Francis Bond, David Moeljadi, Nurril Hirfana Mohamed Noor, Suerya Sapuan, Muhammad Zulhelmy Mohamed Rosman, Hammam Riza and Tan Enya Kong (2011–2015). License: [MIT License](https://opensource.org/licenses/MIT).
+- [Japanese WordNet](https://bond-lab.github.io/wnja/), as packaged in the Open Multilingual Wordnet 1.4 (https://omwn.org/): the synsets of Japanese words, which link them to the other wordnet. By the National Institute of Information and Communications Technology (NICT): Hitoshi Isahara, Francis Bond, Kiyotaka Uchimoto, Masao Utiyama, Kyoko Kanzaki. License: [Japanese WordNet license (WordNet-style)](https://bond-lab.github.io/wnja/).
+- [Princeton WordNet 3.0](https://wordnet.princeton.edu/), as packaged in the Open Multilingual Wordnet 1.4 (https://omwn.org/): the English words of the synsets, which tell which Japanese entry a synset is a sense of, and their definitions as sense hints. By Princeton University (Christiane Fellbaum, ed., WordNet: An Electronic Lexical Database, MIT Press, 1998). License: [WordNet 3.0 license](https://wordnet.princeton.edu/license-and-commercial-use).
+- [JMdict (JMdict_e: the Japanese and English parts)](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project): the headwords the meanings are filed under, and the readings and English meanings that tell which entry a source's spelling is. By the Electronic Dictionary Research and Development Group (EDRDG), Jim Breen and the JMdict contributors. License: [CC BY-SA 4.0, under the EDRDG licence](https://www.edrdg.org/edrdg/licence.html).
+- [AI-written meanings and sense order](https://github.com/stkhat/langle/tree/main/data/llm/ja-id): Indonesian meanings of common Japanese words the other sources lack or do not give in their main sense, and the order of common words' senses (most common first, some wrong or repeated senses left out). By Claude (Anthropic), run for Langle. License: no third-party license (written by AI).
+
+## License
+
+[Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). The files were changed from the sources: entries were selected, filtered and reformatted; some meanings were written by AI, and AI put common words' senses in order and left out some wrong ones. See `LICENSE`.
+The data files in this package (@langle/ja-id) are licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+They are derived from:
+- Indonesian Wiktionary (Wikikamus), Japanese entries (https://id.wiktionary.org/), extracted by wiktextract and published by kaikki.org. By the contributors to Wikikamus, listed in each page's history. License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+- English Wiktionary, translation tables (https://kaikki.org/dictionary/English/), extracted by wiktextract and published by kaikki.org. By the contributors to Wiktionary, listed in each page's history. License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+- Indonesian Wiktionary (Wikikamus), Indonesian entries' translation tables (https://id.wiktionary.org/), extracted by wiktextract and published by kaikki.org. By the contributors to Wikikamus, listed in each page's history. License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+- Wordnet Bahasa (Indonesian) (https://github.com/omwn/omw-data), as packaged in the Open Multilingual Wordnet 1.4 (https://omwn.org/). By Francis Bond, David Moeljadi, Nurril Hirfana Mohamed Noor, Suerya Sapuan, Muhammad Zulhelmy Mohamed Rosman, Hammam Riza and Tan Enya Kong (2011–2015). License: MIT License (https://opensource.org/licenses/MIT).
+- Japanese WordNet (https://bond-lab.github.io/wnja/), as packaged in the Open Multilingual Wordnet 1.4 (https://omwn.org/). By the National Institute of Information and Communications Technology (NICT): Hitoshi Isahara, Francis Bond, Kiyotaka Uchimoto, Masao Utiyama, Kyoko Kanzaki. License: Japanese WordNet license (WordNet-style) (https://bond-lab.github.io/wnja/).
+- Princeton WordNet 3.0 (https://wordnet.princeton.edu/), as packaged in the Open Multilingual Wordnet 1.4 (https://omwn.org/). By Princeton University (Christiane Fellbaum, ed., WordNet: An Electronic Lexical Database, MIT Press, 1998). License: WordNet 3.0 license (https://wordnet.princeton.edu/license-and-commercial-use).
+- JMdict (JMdict_e: the Japanese and English parts) (https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project). By the Electronic Dictionary Research and Development Group (EDRDG), Jim Breen and the JMdict contributors. License: CC BY-SA 4.0, under the EDRDG licence (https://www.edrdg.org/edrdg/licence.html).
+- AI-written meanings and sense order (https://github.com/stkhat/langle/tree/main/data/llm/ja-id). By Claude (Anthropic), run for Langle. License: no third-party license (written by AI).
+
+Changes from the sources: entries were selected, filtered and reformatted; some meanings were written by AI, and AI put common words' senses in order and left out some wrong ones.
+
+-------------------------------------------------------------------------------
+
+The Wordnet Bahasa is released under the  MIT License (MIT)
+
+Copyright (c) 2014-2015 Francis Bond, David Moeljadi
+Copyright (c) 2013 Francis Bond, Muhammad Zulhelmy Mohamed Rosman
+Copyright (c) 2012 Francis Bond, Nurril Hirfana Mohamed Noor, Suerya Sapuan, Muhammad Zulhelmy Mohamed Rosman, Hammam Riza, Tan Enya Kong
+Copyright (c) 2011 Francis Bond, Nurril Hirfana Mohamed Noor, Suerya Sapuan
+
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+Copyright: 2009, 2010 NICT
+
+Japanese WordNet
+
+This software and database is being provided to you, the LICENSEE, by
+the National Institute of Information and Communications Technology
+under the following license.  By obtaining, using and/or copying this
+software and database, you agree that you have read, understood, and
+will comply with these terms and conditions:
+  
+  Permission to use, copy, modify and distribute this software and
+  database and its documentation for any purpose and without fee or
+  royalty is hereby granted, provided that you agree to comply with
+  the following copyright notice and statements, including the
+  disclaimer, and that the same appear on ALL copies of the software,
+  database and documentation, including modifications that you make
+  for internal use or for distribution.
+  
+Japanese WordNet Copyright 2009 by the National Institute of
+Information and Communications Technology (NICT).  All rights
+reserved.
+  
+THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND NICT MAKES NO
+REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED.  BY WAY OF EXAMPLE,
+BUT NOT LIMITATION, NICT MAKES NO REPRESENTATIONS OR WARRANTIES OF
+MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE
+OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT INFRINGE
+ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS.
+  
+The name of the National Institute of Information and Communications
+Technology may not be used in advertising or publicity pertaining to
+distribution of the software and/or database.  Title to copyright in
+this software, database and any associated documentation shall at all
+times remain with National Institute of Information and Communications
+Technology and LICENSEE agrees to preserve same.
+
+-------------------------------------------------------------------------------
+
+WordNet Release 3.0
+
+This software and database is being provided to you, the LICENSEE, by
+Princeton University under the following license.  By obtaining, using
+and/or copying this software and database, you agree that you have
+read, understood, and will comply with these terms and conditions.:
+
+Permission to use, copy, modify and distribute this software and
+database and its documentation for any purpose and without fee or
+royalty is hereby granted, provided that you agree to comply with
+the following copyright notice and statements, including the disclaimer,
+and that the same appear on ALL copies of the software, database and
+documentation, including modifications that you make for internal
+use or for distribution.
+
+WordNet 3.0 Copyright 2006 by Princeton University.  All rights reserved.
+
+THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR
+IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-
+ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE
+OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT
+INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR
+OTHER RIGHTS.
+
+The name of Princeton University or Princeton may not be used in
+advertising or publicity pertaining to distribution of the software
+and/or database.  Title to copyright in this software, database and
+any associated documentation shall at all times remain with
+Princeton University and LICENSEE agrees to preserve same.
+
+-------------------------------------------------------------------------------
+
+JMdict (the Japanese-Multilingual Dictionary): JMdict_e, the file of 2026-12-06.
+
+This package uses the JMdict dictionary files. These files are the property of the
+Electronic Dictionary Research and Development Group (EDRDG), and are used in
+conformance with the Group's licence (https://www.edrdg.org/edrdg/licence.html).
+The EDRDG's home page: https://www.edrdg.org/. The JMdict project:
+https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project.
+
+Only JMdict's Japanese and English parts are used. The files are licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0,
+https://creativecommons.org/licenses/by-sa/4.0/); the data derived from them here is
+under the same licence.
+
+kanji-data, kanjiapi.dev & @polyglot-bundles/ja-jlpt-syllabi (MIT)
+Copyright (c) polyglot-bundles contributors
+MIT License
+
+Copyright 2023 Iridium Szreter
+Copyright (c) 2026 Septian Ganendra S. K. (https://jepang.org)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+Konjugasi Kotoba v7
+Klasifikasi awal dibantu kuromoji.js 0.1.2 (Apache-2.0, https://github.com/takuyaa/kuromoji.js) dan kamus IPA di dalam paket tersebut. Hasil ini berupa pemetaan kata Kotoba ke kelompok pedagogis, tanpa distribusi ulang kamus atau mesin analisis. Pemeriksaan meliputi kecocokan bacaan dan bentuk dasar, homograf, akhiran yang ambigu, kata kerja tidak beraturan serta kelayakan kata sebagai bentuk kamus. Contoh penyesuaian sesuai makna kartu adalah いる (ada, ichidan), 要る (perlu, godan) dan 過ぎる (すぎる, ichidan).
+Daftar latihan berfokus pada bentuk kamus, termasuk sejumlah frasa verbal. Imbuhan terikat, bentuk permintaan seperti 下さい, bentuk dengan perubahan khusus seperti 有り得る (ありうる), dan beberapa ungkapan yang hanya muncul pada pola tertentu tidak dijadikan soal. Bentuk yang mungkin dibuat secara tata bahasa belum tentu lazim dipakai dalam semua konteks.
+Rujukan untuk pengecualian
+https://www.edrdg.org/wwwjdic/wwwverbinf.html
+https://mainichi-nonbiri.com/qa/qa147/
+Kotoba v7 · Bacaan kalimat
+Pemenggalan kata, bacaan hiragana dan bentuk dasar dalam contoh serta latihan dibantu kuromoji.js 0.1.2 (Takuya Asano, Apache-2.0, https://github.com/takuyaa/kuromoji.js) dengan kamus MeCab IPADIC 2.7.0-20070801. Proses ini dilakukan saat persiapan materi. Aplikasi memakai hasil yang sudah dihitung, tanpa mengunduh mesin analisis atau kamus IPADIC saat belajar. Kami mencocokkan gabungan kata dengan koleksi Kotoba dan menyesuaikan bacaan pada konteks tertentu seperti 今日中, 一人 dan 弾ける. Ada bentuk yang dibaca atau diartikan berbeda tergantung kalimat. Glosarium singkat di dalam kalimat memberi bantuan kontekstual dan terpisah dari jumlah kosakata tiap level. Pemeriksaan otomatis memastikan teks utuh dapat disusun kembali dari semua bagiannya. Bacaan dan terjemahan belum seluruhnya ditinjau penutur asli.
+Library dependencies
+====================
+
+This software includes a binary and/or source version of data from
+
+* mecab-ipadic-2.7.0-20070801
+
+which can be obtained from
+
+http://atilika.com/releases/mecab-ipadic/mecab-ipadic-2.7.0-20070801.tar.gz
+
+or
+
+http://jaist.dl.sourceforge.net/project/mecab/mecab-ipadic/2.7.0-20070801/mecab-ipadic-2.7.0-20070801.tar.gz
+
+
+
+Copyright and license
+=====================
+
+
+mecab-ipadic-2.7.0-20070801
+---------------------------
+
+Copyright 2000, 2001, 2002, 2003 Nara Institute of Science
+and Technology.  All Rights Reserved.
+
+Use, reproduction, and distribution of this software is permitted.
+Any copy of this software, whether in its original form or modified,
+must include both the above copyright notice and the following
+paragraphs.
+
+Nara Institute of Science and Technology (NAIST),
+the copyright holders, disclaims all warranties with regard to this
+software, including all implied warranties of merchantability and
+fitness, in no event shall NAIST be liable for
+any special, indirect or consequential damages or any damages
+whatsoever resulting from loss of use, data or profits, whether in an
+action of contract, negligence or other tortuous action, arising out
+of or in connection with the use or performance of this software.
+
+A large portion of the dictionary entries
+originate from ICOT Free Software.  The following conditions for ICOT
+Free Software applies to the current dictionary as well.
+
+Each User may also freely distribute the Program, whether in its
+original form or modified, to any third party or parties, PROVIDED
+that the provisions of Section 3 ("NO WARRANTY") will ALWAYS appear
+on, or be attached to, the Program, which is distributed substantially
+in the same form as set out herein and that such intended
+distribution, if actually made, will neither violate or otherwise
+contravene any of the laws and regulations of the countries having
+jurisdiction over the User or the intended distribution itself.
+
+NO WARRANTY
+
+The program was produced on an experimental basis in the course of the
+research and development conducted during the project and is provided
+to users as so produced on an experimental basis.  Accordingly, the
+program is provided without any warranty whatsoever, whether express,
+implied, statutory or otherwise.  The term "warranty" used herein
+includes, but is not limited to, any warranty of the quality,
+performance, merchantability and fitness for a particular purpose of
+the program and the nonexistence of any infringement or violation of
+any right of any third party.
+
+Each user of the program will agree and understand, and be deemed to
+have agreed and understood, that there is no warranty whatsoever for
+the program and, accordingly, the entire risk arising from or
+otherwise connected with the program is assumed by the user.
+
+Therefore, neither ICOT, the copyright holder, or any other
+organization that participated in or was otherwise related to the
+development of the program and their respective officials, directors,
+officers and other employees shall be held liable for any and all
+damages, including, without limitation, general, special, incidental
+and consequential damages, arising out of or otherwise in connection
+with the use or inability to use the program or any product, material
+or result produced or otherwise obtained by using the program,
+regardless of whether they have been advised of, or otherwise had
+knowledge of, the possibility of such damages at any time during the
+project or thereafter.  Each user will be deemed to have agreed to the
+foregoing by his or her commencement of use of the program.  The term
+"use" as used herein includes, but is not limited to, the use,
+modification, copying and distribution of the program and the
+production of secondary products from the program.
+
+In the case where the program, whether in its original form or
+modified, was distributed or delivered to or received by a user from
+any person, organization or entity other than ICOT, unless it makes or
+grants independently of ICOT any specific warranty to the user in
+writing, such person, organization or entity, will also be exempted
+from and not be held liable to the user for any such damages as noted
+above as far as the program is concerned.
+Audit kosakata dan lisensi perbaikan data v7 ada di /audit.txt. Perubahan di /corrections.js.

@@ -1,0 +1,315 @@
+#Angka & hitungan
+一 イチ,イツ ひと.つ 一つ Satu
+二 ニ ふた.つ 二つ Dua
+三 サン みっ.つ 三月 Tiga
+四 シ よん,よっ.つ 四月 Empat
+五 ゴ いつ.つ 五つ Lima
+六 ロク むっ.つ 六月 Enam
+七 シチ なな,なな.つ 七月 Tujuh
+八 ハチ やっ.つ 八つ Delapan
+九 キュウ,ク ここの.つ 九月 Sembilan
+十 ジュウ とお 十月 Sepuluh
+百 ヒャク - 百 Seratus
+千 セン ち 千 Seribu
+万 マン,バン よろず 一万 Sepuluh ribu
+億 オク - 一億 Seratus juta
+零 レイ - 零 Nol
+数 スウ,ス かず,かぞ.える 数学 Bilangan
+円 エン まる.い 円 Yen, lingkaran
+金 キン,コン かね 金曜日 Emas, uang
+分 ブン,フン,ブ わ.かる 三十分 Menit, bagian
+半 ハン なか.ば 半ズボン Setengah
+#Hari & waktu
+日 ニチ,ジツ ひ,か 日曜日 Hari, matahari
+月 ゲツ,ガツ つき 月曜日 Bulan
+火 カ ひ 火曜日 Api
+水 スイ みず 水曜日 Air
+木 モク,ボク き,こ 木曜日 Pohon, kayu
+土 ド,ト つち 土曜日 Tanah
+曜 ヨウ - 曜日 Hari dalam pekan
+年 ネン とし 今年 Tahun
+時 ジ とき 時間 Waktu, jam
+間 カン,ケン あいだ,ま 時間 Jeda, antara
+今 コン,キン いま 今週 Sekarang
+週 シュウ - 毎週 Minggu
+毎 マイ - 毎日 Setiap
+朝 チョウ あさ 毎朝 Pagi
+昼 チュウ ひる 昼 Siang
+夜 ヤ よる,よ 今夜 Malam
+夕 セキ ゆう 夕方 Sore
+午 ゴ - 午後 Tengah hari
+前 ゼン まえ 午前中 Depan, sebelum
+後 ゴ,コウ あと,うし.ろ 午後 Sesudah, belakang
+#Orang & keluarga
+人 ジン,ニン ひと 日本人 Orang
+子 シ,ス こ 子供 Anak
+女 ジョ,ニョ おんな 女性 Perempuan
+男 ダン,ナン おとこ 男性 Laki-laki
+父 フ ちち 父 Ayah
+母 ボ はは 母 Ibu
+兄 ケイ,キョウ あに 兄弟 Kakak laki-laki
+姉 シ あね 姉妹 Kakak perempuan
+弟 テイ,ダイ おとうと 兄弟 Adik laki-laki
+妹 マイ いもうと 妹 Adik perempuan
+友 ユウ とも 友達 Teman
+私 シ わたし,わたくし 私 Saya, pribadi
+家 カ,ケ いえ,や 家族 Rumah, keluarga
+族 ゾク - 家族 Kelompok, keluarga
+親 シン おや,した.しい 両親 Orang tua, akrab
+夫 フ,フウ おっと 夫婦 Suami
+妻 サイ つま 妻 Istri
+先 セン さき 先生 Terlebih dahulu
+生 セイ,ショウ い.きる,う.まれる,なま 学生 Hidup, lahir
+名 メイ,ミョウ な 名札 Nama
+#Alam & musim
+山 サン やま 富士山 Gunung
+川 セン かわ 川 Sungai
+田 デン た 田んぼ Sawah
+空 クウ そら,あ.く 空港 Langit, kosong
+天 テン あめ,あま 天気 Langit
+気 キ,ケ - 電気 Energi, suasana
+雨 ウ あめ,あま 大雨 Hujan
+雪 セツ ゆき 雪 Salju
+風 フウ,フ かぜ,かざ 台風 Angin
+花 カ はな 花火 Bunga
+草 ソウ くさ 草 Rumput
+林 リン はやし 林 Hutan kecil
+森 シン もり 森 Hutan lebat
+海 カイ うみ 海岸 Laut
+石 セキ,シャク いし 石 Batu
+星 セイ,ショウ ほし 星 Bintang
+春 シュン はる 春 Musim semi
+夏 カ,ゲ なつ 夏 Musim panas
+秋 シュウ あき 秋 Musim gugur
+冬 トウ ふゆ 冬 Musim dingin
+#Tempat & perjalanan
+上 ジョウ,ショウ うえ,あ.がる 上着 Atas
+下 カ,ゲ した,さ.がる 地下鉄 Bawah
+中 チュウ,ジュウ なか 中学校 Tengah, dalam
+外 ガイ,ゲ そと,ほか 外国語 Luar
+右 ウ,ユウ みぎ 右 Kanan
+左 サ ひだり 左 Kiri
+東 トウ ひがし 東京 Timur
+西 セイ,サイ にし 西 Barat
+南 ナン,ナ みなみ 南 Selatan
+北 ホク きた 北 Utara
+国 コク くに 外国人 Negara
+町 チョウ まち 町 Kota kecil
+村 ソン むら 村 Desa
+道 ドウ,トウ みち 道路 Jalan
+車 シャ くるま 電車 Kendaraan, mobil
+駅 エキ - 駅員 Stasiun
+店 テン みせ 店員 Toko
+門 モン かど 門 Gerbang
+入 ニュウ はい.る,い.れる 入口 Masuk
+出 シュツ,スイ で.る,だ.す 出口 Keluar
+#Belajar & bahasa
+学 ガク まな.ぶ 学校 Belajar
+校 コウ - 学校 Sekolah
+本 ホン もと 本棚 Buku, asal
+語 ゴ かた.る 日本語 Bahasa, kata
+文 ブン,モン ふみ 文法 Kalimat, tulisan
+字 ジ あざ 漢字 Huruf
+漢 カン - 漢字 Tiongkok, Han
+英 エイ - 英語 Inggris, unggul
+読 ドク,トク よ.む 読書 Membaca
+書 ショ か.く 辞書 Menulis, buku
+聞 ブン,モン き.く 新聞 Mendengar, bertanya
+話 ワ はな.す,はなし 会話 Berbicara, cerita
+言 ゲン,ゴン い.う,こと 言葉 Mengatakan
+教 キョウ おし.える,おそ.わる 教室 Mengajar
+室 シツ むろ 教室 Ruangan
+紙 シ かみ 折り紙 Kertas
+答 トウ こた.える,こた.え 答え Jawaban
+問 モン と.う,と.い 質問 Pertanyaan
+試 シ ため.す,こころ.みる 試験 Mencoba, ujian
+験 ケン,ゲン - 経験 Pengalaman, ujian
+#Kegiatan
+行 コウ,ギョウ い.く,ゆ.く,おこな.う 旅行 Pergi, melakukan
+来 ライ く.る 来年 Datang
+帰 キ かえ.る 帰る Pulang
+食 ショク,ジキ た.べる,く.う 食堂 Makan
+飲 イン の.む 飲む Minum
+見 ケン み.る,み.える 見る Melihat
+買 バイ か.う 買う Membeli
+売 バイ う.る 売る Menjual
+休 キュウ やす.む 休日 Istirahat
+会 カイ,エ あ.う 会社 Bertemu
+立 リツ,リュウ た.つ 立つ Berdiri
+座 ザ すわ.る 座席 Duduk
+歩 ホ,ブ ある.く 歩道 Berjalan
+走 ソウ はし.る 走る Berlari
+作 サク,サ つく.る 作文 Membuat
+使 シ つか.う 使う Menggunakan
+開 カイ あ.ける,ひら.く 開ける Membuka
+閉 ヘイ し.める,と.じる 閉める Menutup
+選 セン えら.ぶ 選びます Memilih
+比 ヒ くら.べる 比べます Membandingkan
+#Sifat & tubuh
+大 ダイ,タイ おお.きい 大学 Besar
+小 ショウ ちい.さい,こ 小学校 Kecil
+高 コウ たか.い 高校 Tinggi, mahal
+安 アン やす.い 安い Murah, tenteram
+新 シン あたら.しい 新聞 Baru
+古 コ ふる.い 古い Lama, kuno
+長 チョウ なが.い 社長 Panjang, kepala
+白 ハク,ビャク しろ,しろ.い 白米 Putih
+黒 コク くろ,くろ.い 黒板 Hitam
+赤 セキ,シャク あか,あか.い 赤ちゃん Merah
+青 セイ,ショウ あお,あお.い 青い Biru
+手 シュ て,た 手紙 Tangan
+足 ソク あし,た.りる 足 Kaki, cukup
+目 モク,ボク め,ま 目 Mata
+口 コウ,ク くち 入口 Mulut, bukaan
+耳 ジ みみ 耳 Telinga
+頭 トウ,ズ あたま 頭痛 Kepala
+心 シン こころ 心臓 Hati, batin
+体 タイ,テイ からだ 体育館 Tubuh
+力 リョク,リキ ちから 力 Kekuatan
+#Benda & teknologi
+電 デン - 電話番号 Listrik
+携 ケイ たずさ.える 携帯電話 Membawa serta
+帯 タイ お.びる,おび 携帯電話 Sabuk, mengenakan
+機 キ はた 洗濯機 Mesin, kesempatan
+計 ケイ はか.る 時計 Mengukur, menghitung
+画 ガ,カク - 画面 Gambar, goresan
+面 メン おもて,つら 画面 Permukaan, sisi
+音 オン,イン おと,ね 音楽 Suara
+楽 ガク,ラク たの.しい 音楽 Musik, menyenangkan
+写 シャ うつ.す 写真 Menyalin, memotret
+真 シン ま 写真 Benar, asli
+自 ジ,シ みずか.ら 自転車 Diri sendiri
+転 テン ころ.ぶ 自転車 Berputar
+動 ドウ うご.く 動物 Bergerak
+物 ブツ,モツ もの 動物 Benda
+料 リョウ - 料理 Bahan, biaya
+理 リ - 理科 Prinsip, logika
+飯 ハン めし ご飯 Nasi, makanan
+茶 チャ,サ - お茶 Teh
+魚 ギョ さかな,うお 魚屋 Ikan
+#N4 · Belanja dan perjalanan
+代 ダイ か.わる 電気代 Biaya, pengganti
+貸 タイ か.す 貸す Meminjamkan
+借 シャク か.りる 借りる Meminjam
+払 フツ はら.う 払う Membayar
+送 ソウ おく.る 送料 Mengirim
+返 ヘン かえ.す 返事 Mengembalikan
+品 ヒン しな 商品 Barang
+商 ショウ あきな.う 商品 Berdagang
+注 チュウ そそ.ぐ 注文 Menuangkan, memperhatikan
+旅 リョ たび 旅行 Perjalanan
+通 ツウ とお.る 通路 Melewati
+路 ロ じ 通路 Jalur
+運 ウン はこ.ぶ 運賃 Membawa, nasib
+急 キュウ いそ.ぐ 急行 Bergegas
+特 トク - 特別 Istimewa
+発 ハツ - 始発 Berangkat, memancarkan
+始 シ はじ.める 始発 Mulai
+終 シュウ お.わる 終点 Akhir
+乗 ジョウ の.る 乗る Menaiki
+降 コウ お.りる 降りる Turun
+#N4 · Sekolah dan pekerjaan
+業 ギョウ - 残業 Pekerjaan
+集 シュウ あつ.める 集める Mengumpulkan
+研 ケン と.ぐ 研究会 Mengasah, meneliti
+究 キュウ きわ.める 研究会 Mendalami
+進 シン すす.む 進学 Maju
+卒 ソツ - 卒業 Lulus
+課 カ - 課題 Tugas, bagian
+題 ダイ - 課題 Topik
+習 シュウ なら.う 予習 Mempelajari
+予 ヨ - 予習 Sebelumnya
+復 フク - 復習 Kembali, mengulang
+残 ザン のこ.る 残業 Tersisa
+部 ブ - 部下 Bagian
+社 シャ - 社員 Perusahaan
+員 イン - 社員 Anggota
+同 ドウ おな.じ 同僚 Sama
+者 シャ もの 担当者 Orang
+助 ジョ たす.ける 助手 Menolong
+別 ベツ わか.れる 送別会 Berpisah, berbeda
+招 ショウ まね.く 招待状 Mengundang
+#N4 · Kondisi dan perasaan
+病 ビョウ や.む 病室 Sakit
+院 イン - 入院 Lembaga
+痛 ツウ いた.い 腹痛 Sakit, nyeri
+温 オン あたた.かい 体温計 Hangat, suhu
+度 ド たび 湿度 Derajat, kali
+重 ジュウ おも.い 体重 Berat
+血 ケツ ち 血圧 Darah
+知 チ し.る 知る Mengetahui
+思 シ おも.う 思う Berpikir
+泣 キュウ な.く 泣く Menangis
+笑 ショウ わら.う 笑う Tertawa
+喜 キ よろこ.ぶ 喜ぶ Gembira
+悲 ヒ かな.しい 悲しい Sedih
+待 タイ ま.つ 待つ Menunggu
+約 ヤク - 約束 Janji, kira-kira
+束 ソク たば 約束 Ikatan
+意 イ - 意見 Maksud, pikiran
+持 ジ も.つ 持つ Memegang
+覚 カク おぼ.える 覚える Mengingat
+忘 ボウ わす.れる 忘れる Lupa
+#N3 · Pekerjaan dan keputusan
+条 ジョウ - 条件 Pasal, syarat
+件 ケン - 条件 Perkara
+期 キ - 期限 Jangka waktu
+限 ゲン かぎ.る 期限 Batas
+内 ナイ うち 内容 Bagian dalam
+容 ヨウ - 内容 Isi, wadah
+変 ヘン か.わる 変更 Perubahan
+更 コウ さら 変更 Memperbarui
+結 ケツ むす.ぶ 結論 Mengikat
+果 カ は.たす 結果 Hasil, buah
+断 ダン ことわ.る 判断 Memutuskan
+的 テキ まと 目的 Sasaran
+由 ユ よし 理由 Alasan
+情 ジョウ なさ.け 事情 Perasaan, keadaan
+事 ジ こと 事情 Perihal
+状 ジョウ - 状況 Keadaan, surat
+況 キョウ - 状況 Situasi
+責 セキ せ.める 責任 Tanggung jawab
+任 ニン まか.せる 責任 Memercayakan
+判 ハン - 判断 Menilai
+#N3 · Masyarakat dan ekonomi
+経 ケイ へ.る 経済 Melalui, mengelola
+済 サイ す.む 済む Selesai
+政 セイ - 政治 Pemerintahan
+治 ジ,チ おさ.める 政治 Memerintah, menyembuhkan
+法 ホウ - 法律 Hukum, metode
+律 リツ - 法律 Aturan
+育 イク そだ.つ 教育 Membesarkan
+民 ミン たみ 市民 Warga
+市 シ いち 市民 Kota, pasar
+世 セ よ 世代 Dunia, generasi
+平 ヘイ たい.ら 平和 Rata, damai
+和 ワ なご.む 平和 Harmoni
+産 サン う.む 産業 Menghasilkan
+農 ノウ - 農業 Pertanian
+費 ヒ つい.やす 費用 Pengeluaran
+用 ヨウ もち.いる 費用 Kegunaan
+質 シツ - 品質 Mutu
+価 カ あたい 価格 Harga, nilai
+格 カク - 価格 Standar
+値 チ ね 価値 Nilai
+#N3 · Lingkungan dan perubahan
+候 コウ - 気候 Musim, kondisi
+圧 アツ - 気圧 Tekanan
+湿 シツ しめ.る 湿度 Lembap
+洋 ヨウ - 海洋 Samudra, Barat
+災 サイ わざわ.い 災害 Bencana
+害 ガイ - 災害 Kerugian, bahaya
+震 シン ふる.える 地震 Gempa, bergetar
+地 ジ,チ - 地震 Bumi, tanah
+停 テイ - 停電 Berhenti
+資 シ - 資源 Sumber, modal
+源 ゲン みなもと 資源 Asal, sumber
+然 ネン,ゼン - 天然ガス Demikian, alami
+保 ホ たも.つ 保護 Menjaga
+護 ゴ まも.る 保護 Melindungi
+対 タイ - 対策 Menghadapi, pasangan
+策 サク - 対策 Langkah, strategi
+防 ボウ ふせ.ぐ 防災 Mencegah
+避 ヒ さ.ける 避難 Menghindar
+難 ナン むずか.しい 避難 Kesulitan
+景 ケイ - 風景 Pemandangan
